@@ -116,7 +116,7 @@ EAX 2.0 deferred: absent
 Starting RENDER device...
 * GPU: NVIDIA GeForce RTX 4080 SUPER
 * Vertex Processor: PURE HARDWARE
-*     Texture memory: 4082 M
+*     Texture memory: 4086 M
 *          DDI-level: 9.0
 * GPU shading: vs(fffe0300/3.0/30), ps(ffff0300/3.0/30)
 * GPU vertex cache: recognized, 24
@@ -422,18 +422,9 @@ Loading actor: mp_actor
 * prefetching: zone_x2
 * prefetching: zone_x3
 * [Object-prefetch] objects: 4679
-* [Object-prefetch] time:    2341 ms
+* [Object-prefetch] time:    3829 ms
 * [Object-prefetch] memory:  117063Kb
-* [Object-prefetch] average: 0.50 ms, 25619 bytes
-* DVB created: 1024K
-* DIB created: 512K
-* SSample: 2560x1920
-* created RT($user$rendertarget), 2560x1920
-* created RT($user$distort), 2560x1920
-* SSample: enabled
-* GPU shading: vs(fffe0300/3.0/30), ps(ffff0300/3.0/30)
-* GPU vertex cache: unrecognized, 16
-*** RESET [144 ms]
+* [Object-prefetch] average: 0.82 ms, 25619 bytes
 SERVER: Starting...
 ! sv_Connect: all/single/alife
 Created server_game single
@@ -445,7 +436,7 @@ SERVER: Loading alife simulator...
 6176 spawn points are successfully loaded
 Adding Story item ID [3], Object [escape_trader] at level [l01_escape]
 Adding Story item ID [0], Object [escape_blockpost_case] at level [l01_escape]
-* Loading ai space is successfully completed (0.053s,  15.558 Mb)
+* Loading ai space is successfully completed (0.088s,  15.558 Mb)
 Adding Story item ID [1], Object [escape_robbed_novice] at level [l01_escape]
 Adding Story item ID [2], Object [escape_night_star] at level [l01_escape]
 * Saving spawn extra info...
@@ -456,7 +447,7 @@ Adding Story item ID [2], Object [escape_night_star] at level [l01_escape]
 * Saving anomalies...
 * Saving organizations and discoveries...
 * Saving news...
-* Game all.sav is successfully saved to file 'savedgames\all.sav' (2535755 bytes)
+* Game all.sav is successfully saved to file 'savedgames\all.sav' (2536015 bytes)
 * Saving spawn extra info...
 * Saving objects...
 13477 objects are successfully saved
@@ -465,9 +456,9 @@ Adding Story item ID [2], Object [escape_night_star] at level [l01_escape]
 * Saving anomalies...
 * Saving organizations and discoveries...
 * Saving news...
-* Game all.sav is successfully saved to file 'savedgames\all.sav' (2535755 bytes)
+* Game all.sav is successfully saved to file 'savedgames\all.sav' (2536015 bytes)
 * New game is successfully created!
-* Loading alife simulator is successfully completed ( 25.249 Mb)
+* Loading alife simulator is successfully completed ( 25.265 Mb)
 SERVER: Connecting...
 CLIENT: Connecting to 'localhost'...
 * Client connect on port 5445
@@ -477,11 +468,14 @@ Opening stream...
 Loading CFORM...
 Loading shaders...
 * SSample: 2560x1920
+* created RT($user$rendertarget), 2560x1920
+* created RT($user$distort), 2560x1920
 * SSample: enabled
 * created RT($user$shadow), 512x512
 * created RT($user$temp), 512x512
 * created RT($user$projector), 512x512
 Loading geometry...
+* CL_TimeSync: DELTA: 0
 * [Loading VB] 64845 verts, 1519 Kb
 * [Loading VB] 15430 verts, 361 Kb
 * [Loading VB] 65340 verts, 1786 Kb
@@ -503,7 +497,6 @@ Loading geometry...
 * [Loading IB] 18297 indices, 35 Kb
 Loading spatial-DB...
 Loading details...
-* MEMORY USAGE: 241565 K
 * [DETAILS] VertexConsts(256), Batch(50)
 * [DETAILS] 44900 v(20), 31400 p
 * [DETAILS] Batch(50), VB(876K), IB(183K)
@@ -515,7 +508,6 @@ Loading AI objects...
 * Initializing level script process
 Syncronizing...
 CLIENT: Spawning...
-* CL_TimeSync: DELTA: 9
 Loading textures...
 * t-report - base: 878, 0 K
 * t-report - lmap: 14, 0 K
@@ -656,7 +648,7 @@ Core object lights_abajur_0000 is binded with the script object
 ! Uncached loading 'vodka'...
 ! Uncached loading 'vodka'...
 ! Uncached loading 'helicopter'...
----CHelicopter::state[12489]==(eIdleState)
+---CHelicopter::state[15132]==(eIdleState)
 ! Uncached model loading: gamedata\meshes\physics\vehicles\mi24\veh_mi24_u_01.ogf
 ! Uncached model loading: physics\vehicles\mi24\veh_mi24_u_01:1
 ! Uncached model loading: physics\vehicles\mi24\veh_mi24_u_01:2
@@ -982,58 +974,6 @@ car spawn
 ! Uncached model loading: physics\vehicles\niva\veh_niva_u_01:7
 ! Missing ogg-comment, file:  gamedata\sounds\car\car1.ogg
 car spawn
-! Uncached model loading: gamedata\meshes\monsters\zombi\zombi_2.ogf
-! Uncached model loading: monsters\zombi\zombi_2:1
-Loading reference motions: monsters\zombi_animation
-! Missing ogg-comment, file:  gamedata\sounds\monsters\zombie\zombie_idle_0.ogg
-! Invalid ogg-comment version, file:  gamedata\sounds\monsters\zombie\zombie_idle_1.ogg
-! Invalid ogg-comment version, file:  gamedata\sounds\monsters\zombie\zombie_idle_2.ogg
-! Invalid ogg-comment version, file:  gamedata\sounds\monsters\zombie\zombie_idle_3.ogg
-! Invalid ogg-comment version, file:  gamedata\sounds\monsters\zombie\zombie_idle_4.ogg
-! Invalid ogg-comment version, file:  gamedata\sounds\monsters\zombie\zombie_idle_5.ogg
-! Invalid ogg-comment version, file:  gamedata\sounds\monsters\zombie\zombie_idle_6.ogg
-! Invalid ogg-comment version, file:  gamedata\sounds\monsters\zombie\zombie_idle_7.ogg
-! Invalid ogg-comment version, file:  gamedata\sounds\monsters\zombie\zombie_idle_8.ogg
-! Invalid ogg-comment version, file:  gamedata\sounds\monsters\zombie\zombie_idle_9.ogg
-! Invalid ogg-comment version, file:  gamedata\sounds\monsters\zombie\zombie_idle_10.ogg
-! Invalid ogg-comment version, file:  gamedata\sounds\monsters\zombie\zombie_idle_11.ogg
-! Invalid ogg-comment version, file:  gamedata\sounds\monsters\zombie\zombie_idle_12.ogg
-! Invalid ogg-comment version, file:  gamedata\sounds\monsters\zombie\zombie_idle_13.ogg
-! Invalid ogg-comment version, file:  gamedata\sounds\monsters\zombie\zombie_idle_14.ogg
-! Invalid ogg-comment version, file:  gamedata\sounds\monsters\zombie\zombie_idle_15.ogg
-! Invalid ogg-comment version, file:  gamedata\sounds\monsters\zombie\zombie_eat_0.ogg
-! Invalid ogg-comment version, file:  gamedata\sounds\monsters\zombie\zombie_eat_1.ogg
-! Invalid ogg-comment version, file:  gamedata\sounds\monsters\zombie\zombie_eat_2.ogg
-! Invalid ogg-comment version, file:  gamedata\sounds\monsters\zombie\zombie_eat_3.ogg
-! Missing ogg-comment, file:  gamedata\sounds\monsters\zombie\zombie_attack_0.ogg
-! Invalid ogg-comment version, file:  gamedata\sounds\monsters\zombie\zombie_attack_1.ogg
-! Invalid ogg-comment version, file:  gamedata\sounds\monsters\zombie\zombie_attack_2.ogg
-! Invalid ogg-comment version, file:  gamedata\sounds\monsters\zombie\zombie_attack_3.ogg
-! Invalid ogg-comment version, file:  gamedata\sounds\monsters\zombie\zombie_attack_4.ogg
-! Invalid ogg-comment version, file:  gamedata\sounds\monsters\zombie\zombie_attack_5.ogg
-! Invalid ogg-comment version, file:  gamedata\sounds\monsters\zombie\zombie_attack_6.ogg
-! Invalid ogg-comment version, file:  gamedata\sounds\monsters\zombie\zombie_attack_7.ogg
-! Invalid ogg-comment version, file:  gamedata\sounds\monsters\zombie\zombie_attack_8.ogg
-! Invalid ogg-comment version, file:  gamedata\sounds\monsters\zombie\zombie_attack_9.ogg
-! Invalid ogg-comment version, file:  gamedata\sounds\monsters\zombie\zombie_attack_10.ogg
-! Invalid ogg-comment version, file:  gamedata\sounds\monsters\zombie\zombie_attack_hit_0.ogg
-! Missing ogg-comment, file:  gamedata\sounds\monsters\zombie\zombie_take_damage_0.ogg
-! Invalid ogg-comment version, file:  gamedata\sounds\monsters\zombie\zombie_take_damage_1.ogg
-! Invalid ogg-comment version, file:  gamedata\sounds\monsters\zombie\zombie_take_damage_2.ogg
-! Invalid ogg-comment version, file:  gamedata\sounds\monsters\zombie\zombie_take_damage_3.ogg
-! Invalid ogg-comment version, file:  gamedata\sounds\monsters\zombie\zombie_take_damage_4.ogg
-! Invalid ogg-comment version, file:  gamedata\sounds\monsters\zombie\zombie_take_damage_5.ogg
-! Invalid ogg-comment version, file:  gamedata\sounds\monsters\zombie\zombie_take_damage_6.ogg
-! Invalid ogg-comment version, file:  gamedata\sounds\monsters\zombie\zombie_die_0.ogg
-! Invalid ogg-comment version, file:  gamedata\sounds\monsters\zombie\zombie_die_1.ogg
-! Invalid ogg-comment version, file:  gamedata\sounds\monsters\zombie\zombie_die_2.ogg
-! Invalid ogg-comment version, file:  gamedata\sounds\monsters\zombie\zombie_die_3.ogg
-! Invalid ogg-comment version, file:  gamedata\sounds\monsters\zombie\zombie_die_4.ogg
-! Invalid ogg-comment version, file:  gamedata\sounds\monsters\zombie\zombie_die_5.ogg
-! Invalid ogg-comment version, file:  gamedata\sounds\monsters\zombie\zombie_die_6.ogg
-! Invalid ogg-comment version, file:  gamedata\sounds\monsters\zombie\zombie_die_7.ogg
-! Invalid ogg-comment version, file:  gamedata\sounds\monsters\zombie\zombie_die_8.ogg
-! Invalid ogg-comment version, file:  gamedata\sounds\monsters\zombie\zombie_die_9.ogg
 Core object m_stalker_e is binded with the script object
 ! Uncached loading 'device_pda'...
 ! Uncached loading 'm_car'...
@@ -1649,7 +1589,6 @@ Core object trader_door_0002 is binded with the script object
 ! Uncached loading 'physic_object'...
 ! Uncached loading 'physic_object'...
 ! Uncached loading 'physic_object'...
-! Uncached loading 'medkit'...
 ! Uncached loading 'physic_object'...
 ! Uncached loading 'physic_object'...
 ! Uncached loading 'physic_object'...
@@ -1834,13 +1773,6 @@ Core object actor is binded with the script object
 ! Uncached loading 'bolt'...
 ! Uncached loading 'bolt'...
 ! Uncached loading 'bolt'...
-! Uncached loading 'ph_skeleton_object'...
-! Uncached loading 'ph_skeleton_object'...
-! Uncached loading 'ph_skeleton_object'...
-! Uncached loading 'ph_skeleton_object'...
-! Uncached loading 'ph_skeleton_object'...
-! Uncached loading 'ph_skeleton_object'...
-! Uncached loading 'ph_skeleton_object'...
 Destroying binded object raid_2_soldier_2
 Destroying binded object raid_2_soldier_1
 Destroying binded object raid_2_commander
@@ -1850,75 +1782,79 @@ Destroying binded object raid_1_commander
 Destroying binded object raid_0_soldier_2
 Destroying binded object raid_0_soldier_1
 Destroying binded object raid_0_commander
+! Uncached loading 'ph_skeleton_object'...
+! Uncached loading 'ph_skeleton_object'...
+! Uncached loading 'ph_skeleton_object'...
+! Uncached loading 'ph_skeleton_object'...
+! Uncached loading 'ph_skeleton_object'...
+! Uncached loading 'ph_skeleton_object'...
+! Uncached loading 'ph_skeleton_object'...
+! Uncached loading 'ph_skeleton_object'...
 GAME PATH : 414 -> 231
 GAME PATH LEVEL : 76 -> 76
 GAME PATH : 414 -> 231
 GAME PATH : 414 -> 231
 GAME PATH LEVEL : 76 -> 76
 GAME PATH : 414 -> 231
-GAME PATH : 176 -> 177
+GAME PATH : 176 -> 167
 GAME PATH LEVEL : 76 -> 76
-GAME PATH : 176 -> 177
-GAME PATH : 203 -> 204
+GAME PATH : 176 -> 167
+GAME PATH : 160 -> 161
 GAME PATH LEVEL : 76 -> 76
-GAME PATH : 203 -> 204
-GAME PATH : 160 -> 166
-GAME PATH LEVEL : 76 -> 76
-GAME PATH : 160 -> 166
-GAME PATH : 160 -> 169
-GAME PATH LEVEL : 76 -> 76
-GAME PATH : 160 -> 169
+GAME PATH : 160 -> 161
+---CHelicopter::state[17273]==(eInitiatePatrolByPath)
 GAME PATH : 160 -> 155
 GAME PATH LEVEL : 76 -> 76
 GAME PATH : 160 -> 155
-GAME PATH : 160 -> 169
+GAME PATH : 160 -> 155
 GAME PATH LEVEL : 76 -> 76
-GAME PATH : 160 -> 169
+GAME PATH : 160 -> 155
 GAME PATH : 160 -> 166
 GAME PATH LEVEL : 76 -> 76
 GAME PATH : 160 -> 166
+GAME PATH : 160 -> 161
+GAME PATH LEVEL : 76 -> 76
+GAME PATH : 160 -> 161
+GAME PATH : 160 -> 161
+GAME PATH LEVEL : 76 -> 76
+GAME PATH : 160 -> 161
 GAME PATH : 206 -> 208
 GAME PATH LEVEL : 76 -> 76
 GAME PATH : 206 -> 208
-GAME PATH : 160 -> 169
-GAME PATH LEVEL : 76 -> 76
-GAME PATH : 160 -> 169
-GAME PATH : 160 -> 169
-GAME PATH LEVEL : 76 -> 76
-GAME PATH : 160 -> 169
 GAME PATH : 160 -> 155
 GAME PATH LEVEL : 76 -> 76
 GAME PATH : 160 -> 155
 GAME PATH : 160 -> 166
 GAME PATH LEVEL : 76 -> 76
 GAME PATH : 160 -> 166
-! Uncached loading 'ph_skeleton_object'...
-! Uncached loading 'ph_skeleton_object'...
----CHelicopter::state[13786]==(eInitiatePatrolByPath)
-* MEMORY USAGE: 417915 K
----CHelicopter::state[14649]==(eMovingByPatrolPath)
-! Uncached loading 'ph_skeleton_object'...
-* CL_TimeSync: DELTA: 5
-GAME PATH : 208 -> 207
+GAME PATH : 160 -> 155
 GAME PATH LEVEL : 76 -> 76
-GAME PATH : 208 -> 207
-! Invalid ogg-comment version, file:  gamedata\sounds\script_replics\trader\trader3c.ogg
-GAME PATH : 207 -> 208
+GAME PATH : 160 -> 155
+! Uncached loading 'ph_skeleton_object'...
+! Uncached loading 'ph_skeleton_object'...
+* MEMORY USAGE: 416474 K
+---CHelicopter::state[18074]==(eMovingByPatrolPath)
+! Uncached loading 'ph_skeleton_object'...
+! Uncached loading 'ph_skeleton_object'...
+! Uncached loading 'ph_skeleton_object'...
+* CL_TimeSync: DELTA: 1
+! Invalid ogg-comment version, file:  gamedata\sounds\script_replics\trader\trader3a.ogg
+! Invalid ogg-comment version, file:  gamedata\sounds\script_replics\trader\trader3b.ogg
+GAME PATH : 208 -> 209
 GAME PATH LEVEL : 76 -> 76
-GAME PATH : 207 -> 208
-[news]16:40 \nК востоку от моста на заставе видел стаю собак – в 20-30 штыков:)…Так что делайте выводы, господа…
+GAME PATH : 208 -> 209
 ~ demo_record 1
 Destroying binded object m_stalker_wolf0003
-[news]l05_bar_rostok 16:45 \nrat_group0000 убил Неизвестный сталкер
+[news]16:40 \nВсем внимание. На север от моста на заставе, метрах в 100 за брошенным БТР-ом наткнулся на скопление «Электр»…Кому инфа пригодится – с того пиво.
 * Saving spawn extra info...
 * Saving objects...
-13677 objects are successfully saved
+13676 objects are successfully saved
 * Saving events...
 * Saving tasks...
 * Saving anomalies...
 * Saving organizations and discoveries...
 * Saving news...
-* Game all.sav is successfully saved to file 'savedgames\all.sav' (2740026 bytes)
+* Game all.sav is successfully saved to file 'savedgames\all.sav' (2737231 bytes)
 - Disconnect
 Destroying binded object actor
 Destroying binded object escape_patrol_zone
@@ -1987,18 +1923,18 @@ SERVER: Loading alife simulator...
 * Loading spawn registry...
 6176 spawn points are successfully loaded
 * Loading objects...
-* Loading ai space is successfully completed (0.066s,   9.863 Mb)
+* Loading ai space is successfully completed (0.093s,   9.863 Mb)
 Adding Story item ID [3], Object [escape_trader] at level [l01_escape]
 Adding Story item ID [0], Object [escape_blockpost_case] at level [l01_escape]
 Adding Story item ID [1], Object [escape_robbed_novice] at level [l01_escape]
 Adding Story item ID [2], Object [escape_night_star] at level [l01_escape]
-13677 objects are successfully loaded
+13676 objects are successfully loaded
 * Loading events...
 * Loading tasks...
 * Loading anomalies...
 * Loading organizations and discoveries...
 * Loading news...
-* Game all is successfully loaded from file 'savedgames\all.sav' (0.420s)
+* Game all is successfully loaded from file 'savedgames\all.sav' (0.502s)
 * Loading alife simulator is successfully completed (  7.661 Mb)
 SERVER: Connecting...
 CLIENT: Connecting to 'localhost'...
@@ -2009,6 +1945,8 @@ Opening stream...
 Loading CFORM...
 Loading shaders...
 * SSample: 2560x1920
+* created RT($user$rendertarget), 2560x1920
+* created RT($user$distort), 2560x1920
 * SSample: enabled
 * created RT($user$shadow), 512x512
 * created RT($user$temp), 512x512
@@ -2047,9 +1985,9 @@ Loading AI objects...
 * Initializing level script process
 Syncronizing...
 CLIENT: Spawning...
-* CL_TimeSync: DELTA: 2
+* CL_TimeSync: DELTA: 5
 Loading textures...
-* t-report - base: 866, 0 K
+* t-report - base: 865, 0 K
 * t-report - lmap: 10, 0 K
 ***FATAL***: Too many base-textures (limit: 400 textures or 64M).
         Reduce number of textures (better) or their resolution (worse).
@@ -3589,9 +3527,6 @@ GAME PATH : 670 -> 578
 GAME PATH : 670 -> 578
 GAME PATH LEVEL : 77 -> 77
 GAME PATH : 670 -> 578
-GAME PATH : 439 -> 440
-GAME PATH LEVEL : 77 -> 77
-GAME PATH : 439 -> 440
 GAME PATH : 670 -> 578
 GAME PATH LEVEL : 77 -> 77
 GAME PATH : 670 -> 578
@@ -3622,9 +3557,6 @@ GAME PATH : 670 -> 578
 GAME PATH : 670 -> 578
 GAME PATH LEVEL : 77 -> 77
 GAME PATH : 670 -> 578
-GAME PATH : 439 -> 440
-GAME PATH LEVEL : 77 -> 77
-GAME PATH : 439 -> 440
 GAME PATH : 670 -> 578
 GAME PATH LEVEL : 77 -> 77
 GAME PATH : 670 -> 578
@@ -3643,19 +3575,9 @@ GAME PATH : 670 -> 578
 GAME PATH : 670 -> 578
 GAME PATH LEVEL : 77 -> 77
 GAME PATH : 670 -> 578
-* MEMORY USAGE: 417270 K
+* MEMORY USAGE: 410633 K
+* CL_TimeSync: DELTA: -2
 ~ demo_record 1
-* CL_TimeSync: DELTA: 9
-! Uncached loading 'm_dog_e'...
-! Uncached loading 'm_dog_e'...
-! Uncached loading 'm_dog_e'...
-! Uncached loading 'm_dog_e'...
-! Uncached model loading: gamedata\meshes\actors\dolg\stalker_do_balon_80.ogf
-! Uncached model loading: actors\dolg\stalker_do_balon_80:1
-! Uncached model loading: actors\dolg\stalker_do_balon_80:2
-! Uncached model loading: actors\dolg\stalker_do_balon_80:3
-Loading reference motions: actors\stalker_animation
-Core object m_fraction_soldier0002 is binded with the script object
 ! Uncached model loading: gamedata\meshes\actors\dolg\stalker_do_antigas.ogf
 ! Uncached model loading: actors\dolg\stalker_do_antigas:1
 ! Uncached model loading: actors\dolg\stalker_do_antigas:2
@@ -3669,24 +3591,15 @@ Core object dolg_patrol_commander is binded with the script object
 ! Uncached model loading: actors\dolg\stalker_do_balon_8:2
 Loading reference motions: actors\stalker_animation
 Core object dolg_patrol_soldier2 is binded with the script object
-GAME PATH : 466 -> 465
+! Uncached model loading: gamedata\meshes\actors\dolg\stalker_do_balon_80.ogf
+! Uncached model loading: actors\dolg\stalker_do_balon_80:1
+! Uncached model loading: actors\dolg\stalker_do_balon_80:2
+! Uncached model loading: actors\dolg\stalker_do_balon_80:3
+Loading reference motions: actors\stalker_animation
+Core object m_fraction_soldier0002 is binded with the script object
+GAME PATH : 466 -> 659
 GAME PATH LEVEL : 77 -> 77
-GAME PATH : 466 -> 465
-GAME PATH : 655 -> 653
-GAME PATH LEVEL : 77 -> 77
-GAME PATH : 655 -> 653
-GAME PATH : 656 -> 655
-GAME PATH LEVEL : 77 -> 77
-GAME PATH : 656 -> 655
-GAME PATH : 655 -> 464
-GAME PATH LEVEL : 77 -> 77
-GAME PATH : 655 -> 464
-GAME PATH : 655 -> 656
-GAME PATH LEVEL : 77 -> 77
-GAME PATH : 655 -> 656
-GAME PATH : 583 -> 462
-GAME PATH LEVEL : 77 -> 77
-GAME PATH : 583 -> 462
+GAME PATH : 466 -> 659
 ! Uncached model loading: gamedata\meshes\actors\dolg\stalker_do_balon_2.ogf
 ! Uncached model loading: actors\dolg\stalker_do_balon_2:1
 ! Uncached model loading: actors\dolg\stalker_do_balon_2:2
@@ -3696,9 +3609,9 @@ GAME PATH : 653 -> 655
 GAME PATH LEVEL : 77 -> 77
 GAME PATH : 653 -> 655
 Core object m_fraction_soldier0001 is binded with the script object
-GAME PATH : 653 -> 655
+GAME PATH : 653 -> 465
 GAME PATH LEVEL : 77 -> 77
-GAME PATH : 653 -> 655
+GAME PATH : 653 -> 465
 ! Uncached model loading: gamedata\meshes\actors\dolg\stalker_do_balon_5.ogf
 ! Uncached model loading: actors\dolg\stalker_do_balon_5:1
 ! Uncached model loading: actors\dolg\stalker_do_balon_5:2
@@ -3706,2069 +3619,6 @@ Loading reference motions: actors\stalker_animation
 Core object m_fraction_soldier is binded with the script object
 Core object m_fraction_soldier0000 is binded with the script object
 Destroying binded object dolg_patrol_commander
-* Saving spawn extra info...
-* Saving objects...
-13904 objects are successfully saved
-* Saving events...
-* Saving tasks...
-* Saving anomalies...
-* Saving organizations and discoveries...
-* Saving news...
-* Game all.sav is successfully saved to file 'savedgames\all.sav' (2805257 bytes)
-- Disconnect
-Destroying binded object m_fraction_soldier0000
-Destroying binded object m_fraction_soldier
-Destroying binded object m_fraction_soldier0001
-Destroying binded object m_fraction_soldier0003
-Destroying binded object dolg_patrol_soldier2
-Destroying binded object dolg_patrol_soldier1
-Destroying binded object m_fraction_soldier0002
-Destroying binded object post_zone
-Destroying binded object dram_moment_zone
-Destroying binded object rush_zone_1
-Destroying binded object rush_zone
-Destroying binded object garbage_dolg_kamp
-Destroying binded object assassin2
-Destroying binded object assassin1
-Destroying binded object assassin3
-Destroying binded object avict
-Destroying binded object m_army_sniper
-Destroying binded object script_zone02
-Destroying binded object script_zone01
-Destroying binded object fedya
-Destroying binded object dead_stalker_0_05
-Destroying binded object actor
-cl_netADR_Server 1
-cl_netADR_Device 1
-cl_netCORE 1
-- Destroying level
-SERVER: Starting...
-! sv_Connect: all/single/alife
-Created server_game single
-* Initializing game script process
-SERVER: Loading alife simulator...
-* Loading spawn registry...
-6176 spawn points are successfully loaded
-* Loading objects...
-* Loading ai space is successfully completed (0.057s,   6.859 Mb)
-Adding Story item ID [3], Object [escape_trader] at level [l01_escape]
-Adding Story item ID [0], Object [escape_blockpost_case] at level [l01_escape]
-Adding Story item ID [1], Object [escape_robbed_novice] at level [l01_escape]
-Adding Story item ID [2], Object [escape_night_star] at level [l01_escape]
-13904 objects are successfully loaded
-* Loading events...
-* Loading tasks...
-* Loading anomalies...
-* Loading organizations and discoveries...
-* Loading news...
-* Game all is successfully loaded from file 'savedgames\all.sav' (0.410s)
-* Loading alife simulator is successfully completed (  4.661 Mb)
-SERVER: Connecting...
-CLIENT: Connecting to 'localhost'...
-* Client connect on port 5445
-
-Client : Connect accepted - <All Ok>
-Opening stream...
-Loading CFORM...
-Loading shaders...
-* SSample: 2560x1920
-* SSample: enabled
-* created RT($user$shadow), 512x512
-* created RT($user$temp), 512x512
-* created RT($user$projector), 512x512
-Loading geometry...
-* [Loading VB] 65400 verts, 1532 Kb
-* [Loading VB] 11152 verts, 261 Kb
-* [Loading VB] 65533 verts, 1791 Kb
-* [Loading VB] 65533 verts, 1791 Kb
-* [Loading VB] 65525 verts, 1791 Kb
-* [Loading VB] 65535 verts, 1791 Kb
-* [Loading VB] 65534 verts, 1791 Kb
-* [Loading VB] 65534 verts, 1791 Kb
-* [Loading VB] 65533 verts, 1791 Kb
-* [Loading VB] 65532 verts, 1791 Kb
-* [Loading VB] 65533 verts, 1791 Kb
-* [Loading VB] 65533 verts, 1791 Kb
-* [Loading VB] 65533 verts, 1791 Kb
-* [Loading VB] 65530 verts, 1791 Kb
-* [Loading VB] 65535 verts, 1791 Kb
-* [Loading VB] 65534 verts, 1791 Kb
-* [Loading VB] 65526 verts, 1791 Kb
-* [Loading VB] 65507 verts, 1791 Kb
-* [Loading VB] 65399 verts, 1788 Kb
-* [Loading VB] 65535 verts, 1791 Kb
-* [Loading VB] 65534 verts, 1791 Kb
-* [Loading VB] 65534 verts, 1791 Kb
-* [Loading VB] 65534 verts, 1791 Kb
-* [Loading VB] 65533 verts, 1791 Kb
-* [Loading VB] 19589 verts, 535 Kb
-* [Loading VB] 7193 verts, 196 Kb
-* [Loading IB] 1048575 indices, 2047 Kb
-* [Loading IB] 1048575 indices, 2047 Kb
-* [Loading IB] 1048572 indices, 2047 Kb
-* [Loading IB] 143760 indices, 280 Kb
-Loading spatial-DB...
-Loading details...
-* [DETAILS] VertexConsts(256), Batch(50)
-* [DETAILS] 25150 v(20), 22000 p
-* [DETAILS] Batch(50), VB(491K), IB(128K)
-Loading sectors & portals...
-Loading lights...
-* Loading HOM: gamedata\levels\l05_bar_rostok\level.hom
-Loading game...
-Loading AI objects...
-* Initializing level script process
-Syncronizing...
-CLIENT: Spawning...
-* CL_TimeSync: DELTA: 2
-Loading textures...
-* t-report - base: 895, 0 K
-* t-report - lmap: 13, 0 K
-***FATAL***: Too many base-textures (limit: 400 textures or 64M).
-        Reduce number of textures (better) or their resolution (worse).
-***FATAL***: Too many lmap-textures (limit: 8 textures or 32M).
-        Reduce pixel density (worse) or use more vertex lighting (better).
-CLIENT: Synchronising...
-* Loading design script rostok_bar
-* loading script rostok_bar.script
-Core object actor is binded with the script object
-! Uncached loading 'zone_burning_fuzz'...
-! Uncached loading 'zone_burning_fuzz'...
-! Uncached loading 'zone_burning_fuzz'...
-! Uncached loading 'zone_burning_fuzz'...
-! Uncached loading 'zone_burning_fuzz'...
-! Uncached loading 'zone_burning_fuzz'...
-! Uncached loading 'zone_burning_fuzz'...
-! Uncached loading 'zone_burning_fuzz'...
-! Uncached loading 'zone_burning_fuzz'...
-! Uncached loading 'zone_burning_fuzz'...
-! Uncached loading 'zone_burning_fuzz'...
-! Uncached loading 'zone_burning_fuzz'...
-! Uncached loading 'zone_burning_fuzz'...
-! Uncached loading 'zone_burning_fuzz'...
-! Uncached loading 'zone_burning_fuzz'...
-! Uncached loading 'zone_isparenie'...
-! Uncached loading 'zone_isparenie'...
-! Uncached loading 'zone_isparenie'...
-! Uncached loading 'zone_isparenie'...
-! Uncached loading 'zone_lava'...
-! Uncached loading 'zone_lava'...
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#0.ogf
-! Uncached model loading: meshes\brkbl#0:1
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#1.ogf
-! Uncached model loading: meshes\brkbl#1:1
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#2.ogf
-! Uncached model loading: meshes\brkbl#2:1
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#3.ogf
-! Uncached model loading: meshes\brkbl#3:1
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#4.ogf
-! Uncached model loading: meshes\brkbl#4:1
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#5.ogf
-! Uncached model loading: meshes\brkbl#5:1
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#6.ogf
-! Uncached model loading: meshes\brkbl#6:1
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#7.ogf
-! Uncached model loading: meshes\brkbl#7:1
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#8.ogf
-! Uncached model loading: meshes\brkbl#8:1
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#9.ogf
-! Uncached model loading: meshes\brkbl#9:1
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#10.ogf
-! Uncached model loading: meshes\brkbl#10:1
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#11.ogf
-! Uncached model loading: meshes\brkbl#11:1
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#12.ogf
-! Uncached model loading: meshes\brkbl#12:1
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#13.ogf
-! Uncached model loading: meshes\brkbl#13:1
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#14.ogf
-! Uncached model loading: meshes\brkbl#14:1
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#15.ogf
-! Uncached model loading: meshes\brkbl#15:1
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#16.ogf
-! Uncached model loading: meshes\brkbl#16:1
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#17.ogf
-! Uncached model loading: meshes\brkbl#17:1
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#18.ogf
-! Uncached model loading: meshes\brkbl#18:1
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#19.ogf
-! Uncached model loading: meshes\brkbl#19:1
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#20.ogf
-! Uncached model loading: meshes\brkbl#20:1
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#21.ogf
-! Uncached model loading: meshes\brkbl#21:1
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#22.ogf
-! Uncached model loading: meshes\brkbl#22:1
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#23.ogf
-! Uncached model loading: meshes\brkbl#23:1
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#24.ogf
-! Uncached model loading: meshes\brkbl#24:1
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#25.ogf
-! Uncached model loading: meshes\brkbl#25:1
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#26.ogf
-! Uncached model loading: meshes\brkbl#26:1
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#27.ogf
-! Uncached model loading: meshes\brkbl#27:1
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#28.ogf
-! Uncached model loading: meshes\brkbl#28:1
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#29.ogf
-! Uncached model loading: meshes\brkbl#29:1
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#30.ogf
-! Uncached model loading: meshes\brkbl#30:1
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#31.ogf
-! Uncached model loading: meshes\brkbl#31:1
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#32.ogf
-! Uncached model loading: meshes\brkbl#32:1
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#33.ogf
-! Uncached model loading: meshes\brkbl#33:1
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#34.ogf
-! Uncached model loading: meshes\brkbl#34:1
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#35.ogf
-! Uncached model loading: meshes\brkbl#35:1
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#36.ogf
-! Uncached model loading: meshes\brkbl#36:1
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#37.ogf
-! Uncached model loading: meshes\brkbl#37:1
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#38.ogf
-! Uncached model loading: meshes\brkbl#38:1
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#39.ogf
-! Uncached model loading: meshes\brkbl#39:1
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#40.ogf
-! Uncached model loading: meshes\brkbl#40:1
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#41.ogf
-! Uncached model loading: meshes\brkbl#41:1
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#42.ogf
-! Uncached model loading: meshes\brkbl#42:1
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#43.ogf
-! Uncached model loading: meshes\brkbl#43:1
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#44.ogf
-! Uncached model loading: meshes\brkbl#44:1
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#45.ogf
-! Uncached model loading: meshes\brkbl#45:1
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#46.ogf
-! Uncached model loading: meshes\brkbl#46:1
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#47.ogf
-! Uncached model loading: meshes\brkbl#47:1
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#48.ogf
-! Uncached model loading: meshes\brkbl#48:1
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#49.ogf
-! Uncached model loading: meshes\brkbl#49:1
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#50.ogf
-! Uncached model loading: meshes\brkbl#50:1
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#51.ogf
-! Uncached model loading: meshes\brkbl#51:1
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#52.ogf
-! Uncached model loading: meshes\brkbl#52:1
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#53.ogf
-! Uncached model loading: meshes\brkbl#53:1
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#54.ogf
-! Uncached model loading: meshes\brkbl#54:1
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#55.ogf
-! Uncached model loading: meshes\brkbl#55:1
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#56.ogf
-! Uncached model loading: meshes\brkbl#56:1
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#57.ogf
-! Uncached model loading: meshes\brkbl#57:1
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#58.ogf
-! Uncached model loading: meshes\brkbl#58:1
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#59.ogf
-! Uncached model loading: meshes\brkbl#59:1
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#60.ogf
-! Uncached model loading: meshes\brkbl#60:1
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#61.ogf
-! Uncached model loading: meshes\brkbl#61:1
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#62.ogf
-! Uncached model loading: meshes\brkbl#62:1
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#63.ogf
-! Uncached model loading: meshes\brkbl#63:1
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#64.ogf
-! Uncached model loading: meshes\brkbl#64:1
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#65.ogf
-! Uncached model loading: meshes\brkbl#65:1
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#66.ogf
-! Uncached model loading: meshes\brkbl#66:1
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#67.ogf
-! Uncached model loading: meshes\brkbl#67:1
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#68.ogf
-! Uncached model loading: meshes\brkbl#68:1
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#69.ogf
-! Uncached model loading: meshes\brkbl#69:1
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#70.ogf
-! Uncached model loading: meshes\brkbl#70:1
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#71.ogf
-! Uncached model loading: meshes\brkbl#71:1
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#72.ogf
-! Uncached model loading: meshes\brkbl#72:1
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#73.ogf
-! Uncached model loading: meshes\brkbl#73:1
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#74.ogf
-! Uncached model loading: meshes\brkbl#74:1
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#75.ogf
-! Uncached model loading: meshes\brkbl#75:1
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#76.ogf
-! Uncached model loading: meshes\brkbl#76:1
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#77.ogf
-! Uncached model loading: meshes\brkbl#77:1
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#78.ogf
-! Uncached model loading: meshes\brkbl#78:1
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#79.ogf
-! Uncached model loading: meshes\brkbl#79:1
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#80.ogf
-! Uncached model loading: meshes\brkbl#80:1
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#81.ogf
-! Uncached model loading: meshes\brkbl#81:1
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#82.ogf
-! Uncached model loading: meshes\brkbl#82:1
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#83.ogf
-! Uncached model loading: meshes\brkbl#83:1
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#84.ogf
-! Uncached model loading: meshes\brkbl#84:1
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#85.ogf
-! Uncached model loading: meshes\brkbl#85:1
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#86.ogf
-! Uncached model loading: meshes\brkbl#86:1
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#87.ogf
-! Uncached model loading: meshes\brkbl#87:1
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#88.ogf
-! Uncached model loading: meshes\brkbl#88:1
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#89.ogf
-! Uncached model loading: meshes\brkbl#89:1
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#90.ogf
-! Uncached model loading: meshes\brkbl#90:1
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#91.ogf
-! Uncached model loading: meshes\brkbl#91:1
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#92.ogf
-! Uncached model loading: meshes\brkbl#92:1
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#93.ogf
-! Uncached model loading: meshes\brkbl#93:1
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#94.ogf
-! Uncached model loading: meshes\brkbl#94:1
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#95.ogf
-! Uncached model loading: meshes\brkbl#95:1
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#96.ogf
-! Uncached model loading: meshes\brkbl#96:1
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#97.ogf
-! Uncached model loading: meshes\brkbl#97:1
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#98.ogf
-! Uncached model loading: meshes\brkbl#98:1
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#99.ogf
-! Uncached model loading: meshes\brkbl#99:1
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#100.ogf
-! Uncached model loading: meshes\brkbl#100:1
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#101.ogf
-! Uncached model loading: meshes\brkbl#101:1
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#102.ogf
-! Uncached model loading: meshes\brkbl#102:1
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#103.ogf
-! Uncached model loading: meshes\brkbl#103:1
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#104.ogf
-! Uncached model loading: meshes\brkbl#104:1
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#105.ogf
-! Uncached model loading: meshes\brkbl#105:1
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#106.ogf
-! Uncached model loading: meshes\brkbl#106:1
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#107.ogf
-! Uncached model loading: meshes\brkbl#107:1
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#108.ogf
-! Uncached model loading: meshes\brkbl#108:1
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#109.ogf
-! Uncached model loading: meshes\brkbl#109:1
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#110.ogf
-! Uncached model loading: meshes\brkbl#110:1
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#111.ogf
-! Uncached model loading: meshes\brkbl#111:1
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#112.ogf
-! Uncached model loading: meshes\brkbl#112:1
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#113.ogf
-! Uncached model loading: meshes\brkbl#113:1
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#114.ogf
-! Uncached model loading: meshes\brkbl#114:1
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#115.ogf
-! Uncached model loading: meshes\brkbl#115:1
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#116.ogf
-! Uncached model loading: meshes\brkbl#116:1
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#117.ogf
-! Uncached model loading: meshes\brkbl#117:1
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#118.ogf
-! Uncached model loading: meshes\brkbl#118:1
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#119.ogf
-! Uncached model loading: meshes\brkbl#119:1
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#120.ogf
-! Uncached model loading: meshes\brkbl#120:1
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#121.ogf
-! Uncached model loading: meshes\brkbl#121:1
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#122.ogf
-! Uncached model loading: meshes\brkbl#122:1
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#123.ogf
-! Uncached model loading: meshes\brkbl#123:1
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#124.ogf
-! Uncached model loading: meshes\brkbl#124:1
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#125.ogf
-! Uncached model loading: meshes\brkbl#125:1
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#126.ogf
-! Uncached model loading: meshes\brkbl#126:1
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#127.ogf
-! Uncached model loading: meshes\brkbl#127:1
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#128.ogf
-! Uncached model loading: meshes\brkbl#128:1
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#129.ogf
-! Uncached model loading: meshes\brkbl#129:1
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#130.ogf
-! Uncached model loading: meshes\brkbl#130:1
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#131.ogf
-! Uncached model loading: meshes\brkbl#131:1
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#132.ogf
-! Uncached model loading: meshes\brkbl#132:1
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#133.ogf
-! Uncached model loading: meshes\brkbl#133:1
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#134.ogf
-! Uncached model loading: meshes\brkbl#134:1
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#135.ogf
-! Uncached model loading: meshes\brkbl#135:1
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#136.ogf
-! Uncached model loading: meshes\brkbl#136:1
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#137.ogf
-! Uncached model loading: meshes\brkbl#137:1
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#138.ogf
-! Uncached model loading: meshes\brkbl#138:1
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#139.ogf
-! Uncached model loading: meshes\brkbl#139:1
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#140.ogf
-! Uncached model loading: meshes\brkbl#140:1
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#141.ogf
-! Uncached model loading: meshes\brkbl#141:1
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#142.ogf
-! Uncached model loading: meshes\brkbl#142:1
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#143.ogf
-! Uncached model loading: meshes\brkbl#143:1
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#144.ogf
-! Uncached model loading: meshes\brkbl#144:1
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#145.ogf
-! Uncached model loading: meshes\brkbl#145:1
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#146.ogf
-! Uncached model loading: meshes\brkbl#146:1
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#147.ogf
-! Uncached model loading: meshes\brkbl#147:1
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#148.ogf
-! Uncached model loading: meshes\brkbl#148:1
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#149.ogf
-! Uncached model loading: meshes\brkbl#149:1
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#150.ogf
-! Uncached model loading: meshes\brkbl#150:1
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#151.ogf
-! Uncached model loading: meshes\brkbl#151:1
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#152.ogf
-! Uncached model loading: meshes\brkbl#152:1
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#153.ogf
-! Uncached model loading: meshes\brkbl#153:1
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#154.ogf
-! Uncached model loading: meshes\brkbl#154:1
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#155.ogf
-! Uncached model loading: meshes\brkbl#155:1
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#156.ogf
-! Uncached model loading: meshes\brkbl#156:1
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#157.ogf
-! Uncached model loading: meshes\brkbl#157:1
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#158.ogf
-! Uncached model loading: meshes\brkbl#158:1
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#159.ogf
-! Uncached model loading: meshes\brkbl#159:1
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#160.ogf
-! Uncached model loading: meshes\brkbl#160:1
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#161.ogf
-! Uncached model loading: meshes\brkbl#161:1
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#162.ogf
-! Uncached model loading: meshes\brkbl#162:1
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#163.ogf
-! Uncached model loading: meshes\brkbl#163:1
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#164.ogf
-! Uncached model loading: meshes\brkbl#164:1
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#165.ogf
-! Uncached model loading: meshes\brkbl#165:1
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#166.ogf
-! Uncached model loading: meshes\brkbl#166:1
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#167.ogf
-! Uncached model loading: meshes\brkbl#167:1
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#168.ogf
-! Uncached model loading: meshes\brkbl#168:1
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#169.ogf
-! Uncached model loading: meshes\brkbl#169:1
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#170.ogf
-! Uncached model loading: meshes\brkbl#170:1
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#171.ogf
-! Uncached model loading: meshes\brkbl#171:1
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#172.ogf
-! Uncached model loading: meshes\brkbl#172:1
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#173.ogf
-! Uncached model loading: meshes\brkbl#173:1
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#174.ogf
-! Uncached model loading: meshes\brkbl#174:1
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#175.ogf
-! Uncached model loading: meshes\brkbl#175:1
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#176.ogf
-! Uncached model loading: meshes\brkbl#176:1
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#177.ogf
-! Uncached model loading: meshes\brkbl#177:1
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#178.ogf
-! Uncached model loading: meshes\brkbl#178:1
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#179.ogf
-! Uncached model loading: meshes\brkbl#179:1
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#180.ogf
-! Uncached model loading: meshes\brkbl#180:1
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#181.ogf
-! Uncached model loading: meshes\brkbl#181:1
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#182.ogf
-! Uncached model loading: meshes\brkbl#182:1
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#183.ogf
-! Uncached model loading: meshes\brkbl#183:1
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#184.ogf
-! Uncached model loading: meshes\brkbl#184:1
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#185.ogf
-! Uncached model loading: meshes\brkbl#185:1
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#186.ogf
-! Uncached model loading: meshes\brkbl#186:1
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#187.ogf
-! Uncached model loading: meshes\brkbl#187:1
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#188.ogf
-! Uncached model loading: meshes\brkbl#188:1
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#189.ogf
-! Uncached model loading: meshes\brkbl#189:1
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#190.ogf
-! Uncached model loading: meshes\brkbl#190:1
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#191.ogf
-! Uncached model loading: meshes\brkbl#191:1
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#192.ogf
-! Uncached model loading: meshes\brkbl#192:1
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#193.ogf
-! Uncached model loading: meshes\brkbl#193:1
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#194.ogf
-! Uncached model loading: meshes\brkbl#194:1
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#195.ogf
-! Uncached model loading: meshes\brkbl#195:1
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#196.ogf
-! Uncached model loading: meshes\brkbl#196:1
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#197.ogf
-! Uncached model loading: meshes\brkbl#197:1
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#198.ogf
-! Uncached model loading: meshes\brkbl#198:1
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#199.ogf
-! Uncached model loading: meshes\brkbl#199:1
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#200.ogf
-! Uncached model loading: meshes\brkbl#200:1
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#201.ogf
-! Uncached model loading: meshes\brkbl#201:1
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#202.ogf
-! Uncached model loading: meshes\brkbl#202:1
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#203.ogf
-! Uncached model loading: meshes\brkbl#203:1
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#204.ogf
-! Uncached model loading: meshes\brkbl#204:1
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#205.ogf
-! Uncached model loading: meshes\brkbl#205:1
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#206.ogf
-! Uncached model loading: meshes\brkbl#206:1
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#207.ogf
-! Uncached model loading: meshes\brkbl#207:1
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#208.ogf
-! Uncached model loading: meshes\brkbl#208:1
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#209.ogf
-! Uncached model loading: meshes\brkbl#209:1
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#210.ogf
-! Uncached model loading: meshes\brkbl#210:1
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#211.ogf
-! Uncached model loading: meshes\brkbl#211:1
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#212.ogf
-! Uncached model loading: meshes\brkbl#212:1
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#213.ogf
-! Uncached model loading: meshes\brkbl#213:1
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#214.ogf
-! Uncached model loading: meshes\brkbl#214:1
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#215.ogf
-! Uncached model loading: meshes\brkbl#215:1
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#216.ogf
-! Uncached model loading: meshes\brkbl#216:1
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#217.ogf
-! Uncached model loading: meshes\brkbl#217:1
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#218.ogf
-! Uncached model loading: meshes\brkbl#218:1
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#219.ogf
-! Uncached model loading: meshes\brkbl#219:1
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#220.ogf
-! Uncached model loading: meshes\brkbl#220:1
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#221.ogf
-! Uncached model loading: meshes\brkbl#221:1
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#222.ogf
-! Uncached model loading: meshes\brkbl#222:1
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#223.ogf
-! Uncached model loading: meshes\brkbl#223:1
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#224.ogf
-! Uncached model loading: meshes\brkbl#224:1
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#225.ogf
-! Uncached model loading: meshes\brkbl#225:1
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#226.ogf
-! Uncached model loading: meshes\brkbl#226:1
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#227.ogf
-! Uncached model loading: meshes\brkbl#227:1
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#228.ogf
-! Uncached model loading: meshes\brkbl#228:1
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#229.ogf
-! Uncached model loading: meshes\brkbl#229:1
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#230.ogf
-! Uncached model loading: meshes\brkbl#230:1
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#231.ogf
-! Uncached model loading: meshes\brkbl#231:1
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#232.ogf
-! Uncached model loading: meshes\brkbl#232:1
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#233.ogf
-! Uncached model loading: meshes\brkbl#233:1
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#234.ogf
-! Uncached model loading: meshes\brkbl#234:1
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#235.ogf
-! Uncached model loading: meshes\brkbl#235:1
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#236.ogf
-! Uncached model loading: meshes\brkbl#236:1
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#237.ogf
-! Uncached model loading: meshes\brkbl#237:1
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#238.ogf
-! Uncached model loading: meshes\brkbl#238:1
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#239.ogf
-! Uncached model loading: meshes\brkbl#239:1
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#240.ogf
-! Uncached model loading: meshes\brkbl#240:1
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#241.ogf
-! Uncached model loading: meshes\brkbl#241:1
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#242.ogf
-! Uncached model loading: meshes\brkbl#242:1
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#243.ogf
-! Uncached model loading: meshes\brkbl#243:1
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#244.ogf
-! Uncached model loading: meshes\brkbl#244:1
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#245.ogf
-! Uncached model loading: meshes\brkbl#245:1
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#246.ogf
-! Uncached model loading: meshes\brkbl#246:1
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#247.ogf
-! Uncached model loading: meshes\brkbl#247:1
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#248.ogf
-! Uncached model loading: meshes\brkbl#248:1
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#249.ogf
-! Uncached model loading: meshes\brkbl#249:1
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#250.ogf
-! Uncached model loading: meshes\brkbl#250:1
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#251.ogf
-! Uncached model loading: meshes\brkbl#251:1
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#252.ogf
-! Uncached model loading: meshes\brkbl#252:1
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#253.ogf
-! Uncached model loading: meshes\brkbl#253:1
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#254.ogf
-! Uncached model loading: meshes\brkbl#254:1
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#255.ogf
-! Uncached model loading: meshes\brkbl#255:1
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#256.ogf
-! Uncached model loading: meshes\brkbl#256:1
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#257.ogf
-! Uncached model loading: meshes\brkbl#257:1
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#258.ogf
-! Uncached model loading: meshes\brkbl#258:1
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#259.ogf
-! Uncached model loading: meshes\brkbl#259:1
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#260.ogf
-! Uncached model loading: meshes\brkbl#260:1
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#261.ogf
-! Uncached model loading: meshes\brkbl#261:1
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#262.ogf
-! Uncached model loading: meshes\brkbl#262:1
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#263.ogf
-! Uncached model loading: meshes\brkbl#263:1
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#264.ogf
-! Uncached model loading: meshes\brkbl#264:1
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#265.ogf
-! Uncached model loading: meshes\brkbl#265:1
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#266.ogf
-! Uncached model loading: meshes\brkbl#266:1
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#267.ogf
-! Uncached model loading: meshes\brkbl#267:1
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#268.ogf
-! Uncached model loading: meshes\brkbl#268:1
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#269.ogf
-! Uncached model loading: meshes\brkbl#269:1
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#270.ogf
-! Uncached model loading: meshes\brkbl#270:1
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#271.ogf
-! Uncached model loading: meshes\brkbl#271:1
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#272.ogf
-! Uncached model loading: meshes\brkbl#272:1
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#273.ogf
-! Uncached model loading: meshes\brkbl#273:1
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#274.ogf
-! Uncached model loading: meshes\brkbl#274:1
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#275.ogf
-! Uncached model loading: meshes\brkbl#275:1
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#276.ogf
-! Uncached model loading: meshes\brkbl#276:1
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#277.ogf
-! Uncached model loading: meshes\brkbl#277:1
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#278.ogf
-! Uncached model loading: meshes\brkbl#278:1
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#279.ogf
-! Uncached model loading: meshes\brkbl#279:1
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#280.ogf
-! Uncached model loading: meshes\brkbl#280:1
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#281.ogf
-! Uncached model loading: meshes\brkbl#281:1
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#282.ogf
-! Uncached model loading: meshes\brkbl#282:1
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#283.ogf
-! Uncached model loading: meshes\brkbl#283:1
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#284.ogf
-! Uncached model loading: meshes\brkbl#284:1
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#285.ogf
-! Uncached model loading: meshes\brkbl#285:1
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#286.ogf
-! Uncached model loading: meshes\brkbl#286:1
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#287.ogf
-! Uncached model loading: meshes\brkbl#287:1
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#288.ogf
-! Uncached model loading: meshes\brkbl#288:1
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#289.ogf
-! Uncached model loading: meshes\brkbl#289:1
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#290.ogf
-! Uncached model loading: meshes\brkbl#290:1
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#291.ogf
-! Uncached model loading: meshes\brkbl#291:1
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#292.ogf
-! Uncached model loading: meshes\brkbl#292:1
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#293.ogf
-! Uncached model loading: meshes\brkbl#293:1
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#294.ogf
-! Uncached model loading: meshes\brkbl#294:1
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#295.ogf
-! Uncached model loading: meshes\brkbl#295:1
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#296.ogf
-! Uncached model loading: meshes\brkbl#296:1
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#297.ogf
-! Uncached model loading: meshes\brkbl#297:1
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#298.ogf
-! Uncached model loading: meshes\brkbl#298:1
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#299.ogf
-! Uncached model loading: meshes\brkbl#299:1
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#300.ogf
-! Uncached model loading: meshes\brkbl#300:1
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#301.ogf
-! Uncached model loading: meshes\brkbl#301:1
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#302.ogf
-! Uncached model loading: meshes\brkbl#302:1
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#303.ogf
-! Uncached model loading: meshes\brkbl#303:1
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#304.ogf
-! Uncached model loading: meshes\brkbl#304:1
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#305.ogf
-! Uncached model loading: meshes\brkbl#305:1
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#306.ogf
-! Uncached model loading: meshes\brkbl#306:1
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#307.ogf
-! Uncached model loading: meshes\brkbl#307:1
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#308.ogf
-! Uncached model loading: meshes\brkbl#308:1
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#309.ogf
-! Uncached model loading: meshes\brkbl#309:1
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#310.ogf
-! Uncached model loading: meshes\brkbl#310:1
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#311.ogf
-! Uncached model loading: meshes\brkbl#311:1
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#312.ogf
-! Uncached model loading: meshes\brkbl#312:1
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#313.ogf
-! Uncached model loading: meshes\brkbl#313:1
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#314.ogf
-! Uncached model loading: meshes\brkbl#314:1
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#315.ogf
-! Uncached model loading: meshes\brkbl#315:1
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#316.ogf
-! Uncached model loading: meshes\brkbl#316:1
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#317.ogf
-! Uncached model loading: meshes\brkbl#317:1
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#318.ogf
-! Uncached model loading: meshes\brkbl#318:1
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#319.ogf
-! Uncached model loading: meshes\brkbl#319:1
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#320.ogf
-! Uncached model loading: meshes\brkbl#320:1
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#321.ogf
-! Uncached model loading: meshes\brkbl#321:1
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#322.ogf
-! Uncached model loading: meshes\brkbl#322:1
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#323.ogf
-! Uncached model loading: meshes\brkbl#323:1
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#324.ogf
-! Uncached model loading: meshes\brkbl#324:1
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#325.ogf
-! Uncached model loading: meshes\brkbl#325:1
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#326.ogf
-! Uncached model loading: meshes\brkbl#326:1
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#327.ogf
-! Uncached model loading: meshes\brkbl#327:1
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#328.ogf
-! Uncached model loading: meshes\brkbl#328:1
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#329.ogf
-! Uncached model loading: meshes\brkbl#329:1
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#330.ogf
-! Uncached model loading: meshes\brkbl#330:1
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#331.ogf
-! Uncached model loading: meshes\brkbl#331:1
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#332.ogf
-! Uncached model loading: meshes\brkbl#332:1
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#333.ogf
-! Uncached model loading: meshes\brkbl#333:1
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#334.ogf
-! Uncached model loading: meshes\brkbl#334:1
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#335.ogf
-! Uncached model loading: meshes\brkbl#335:1
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#336.ogf
-! Uncached model loading: meshes\brkbl#336:1
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#337.ogf
-! Uncached model loading: meshes\brkbl#337:1
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#338.ogf
-! Uncached model loading: meshes\brkbl#338:1
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#339.ogf
-! Uncached model loading: meshes\brkbl#339:1
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#340.ogf
-! Uncached model loading: meshes\brkbl#340:1
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#341.ogf
-! Uncached model loading: meshes\brkbl#341:1
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#342.ogf
-! Uncached model loading: meshes\brkbl#342:1
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#343.ogf
-! Uncached model loading: meshes\brkbl#343:1
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#344.ogf
-! Uncached model loading: meshes\brkbl#344:1
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#345.ogf
-! Uncached model loading: meshes\brkbl#345:1
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#346.ogf
-! Uncached model loading: meshes\brkbl#346:1
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#347.ogf
-! Uncached model loading: meshes\brkbl#347:1
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#348.ogf
-! Uncached model loading: meshes\brkbl#348:1
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#349.ogf
-! Uncached model loading: meshes\brkbl#349:1
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#350.ogf
-! Uncached model loading: meshes\brkbl#350:1
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#351.ogf
-! Uncached model loading: meshes\brkbl#351:1
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#352.ogf
-! Uncached model loading: meshes\brkbl#352:1
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#353.ogf
-! Uncached model loading: meshes\brkbl#353:1
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#354.ogf
-! Uncached model loading: meshes\brkbl#354:1
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#355.ogf
-! Uncached model loading: meshes\brkbl#355:1
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#356.ogf
-! Uncached model loading: meshes\brkbl#356:1
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#357.ogf
-! Uncached model loading: meshes\brkbl#357:1
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#358.ogf
-! Uncached model loading: meshes\brkbl#358:1
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#359.ogf
-! Uncached model loading: meshes\brkbl#359:1
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#360.ogf
-! Uncached model loading: meshes\brkbl#360:1
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#361.ogf
-! Uncached model loading: meshes\brkbl#361:1
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#362.ogf
-! Uncached model loading: meshes\brkbl#362:1
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#363.ogf
-! Uncached model loading: meshes\brkbl#363:1
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#364.ogf
-! Uncached model loading: meshes\brkbl#364:1
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#365.ogf
-! Uncached model loading: meshes\brkbl#365:1
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#366.ogf
-! Uncached model loading: meshes\brkbl#366:1
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#367.ogf
-! Uncached model loading: meshes\brkbl#367:1
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#368.ogf
-! Uncached model loading: meshes\brkbl#368:1
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#369.ogf
-! Uncached model loading: meshes\brkbl#369:1
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#370.ogf
-! Uncached model loading: meshes\brkbl#370:1
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#371.ogf
-! Uncached model loading: meshes\brkbl#371:1
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#372.ogf
-! Uncached model loading: meshes\brkbl#372:1
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#373.ogf
-! Uncached model loading: meshes\brkbl#373:1
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#374.ogf
-! Uncached model loading: meshes\brkbl#374:1
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#375.ogf
-! Uncached model loading: meshes\brkbl#375:1
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#376.ogf
-! Uncached model loading: meshes\brkbl#376:1
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#377.ogf
-! Uncached model loading: meshes\brkbl#377:1
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#378.ogf
-! Uncached model loading: meshes\brkbl#378:1
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#379.ogf
-! Uncached model loading: meshes\brkbl#379:1
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#380.ogf
-! Uncached model loading: meshes\brkbl#380:1
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#381.ogf
-! Uncached model loading: meshes\brkbl#381:1
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#382.ogf
-! Uncached model loading: meshes\brkbl#382:1
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#383.ogf
-! Uncached model loading: meshes\brkbl#383:1
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#384.ogf
-! Uncached model loading: meshes\brkbl#384:1
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#385.ogf
-! Uncached model loading: meshes\brkbl#385:1
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#386.ogf
-! Uncached model loading: meshes\brkbl#386:1
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#387.ogf
-! Uncached model loading: meshes\brkbl#387:1
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#388.ogf
-! Uncached model loading: meshes\brkbl#388:1
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#389.ogf
-! Uncached model loading: meshes\brkbl#389:1
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#390.ogf
-! Uncached model loading: meshes\brkbl#390:1
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#391.ogf
-! Uncached model loading: meshes\brkbl#391:1
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#392.ogf
-! Uncached model loading: meshes\brkbl#392:1
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#393.ogf
-! Uncached model loading: meshes\brkbl#393:1
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#394.ogf
-! Uncached model loading: meshes\brkbl#394:1
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#395.ogf
-! Uncached model loading: meshes\brkbl#395:1
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#396.ogf
-! Uncached model loading: meshes\brkbl#396:1
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#397.ogf
-! Uncached model loading: meshes\brkbl#397:1
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#398.ogf
-! Uncached model loading: meshes\brkbl#398:1
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#399.ogf
-! Uncached model loading: meshes\brkbl#399:1
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#400.ogf
-! Uncached model loading: meshes\brkbl#400:1
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#401.ogf
-! Uncached model loading: meshes\brkbl#401:1
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#402.ogf
-! Uncached model loading: meshes\brkbl#402:1
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#403.ogf
-! Uncached model loading: meshes\brkbl#403:1
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#404.ogf
-! Uncached model loading: meshes\brkbl#404:1
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#405.ogf
-! Uncached model loading: meshes\brkbl#405:1
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#406.ogf
-! Uncached model loading: meshes\brkbl#406:1
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#407.ogf
-! Uncached model loading: meshes\brkbl#407:1
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#408.ogf
-! Uncached model loading: meshes\brkbl#408:1
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#409.ogf
-! Uncached model loading: meshes\brkbl#409:1
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#410.ogf
-! Uncached model loading: meshes\brkbl#410:1
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#411.ogf
-! Uncached model loading: meshes\brkbl#411:1
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#412.ogf
-! Uncached model loading: meshes\brkbl#412:1
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#413.ogf
-! Uncached model loading: meshes\brkbl#413:1
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#414.ogf
-! Uncached model loading: meshes\brkbl#414:1
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#415.ogf
-! Uncached model loading: meshes\brkbl#415:1
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#416.ogf
-! Uncached model loading: meshes\brkbl#416:1
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#417.ogf
-! Uncached model loading: meshes\brkbl#417:1
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#418.ogf
-! Uncached model loading: meshes\brkbl#418:1
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#419.ogf
-! Uncached model loading: meshes\brkbl#419:1
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#420.ogf
-! Uncached model loading: meshes\brkbl#420:1
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#421.ogf
-! Uncached model loading: meshes\brkbl#421:1
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#422.ogf
-! Uncached model loading: meshes\brkbl#422:1
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#423.ogf
-! Uncached model loading: meshes\brkbl#423:1
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#424.ogf
-! Uncached model loading: meshes\brkbl#424:1
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#425.ogf
-! Uncached model loading: meshes\brkbl#425:1
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#426.ogf
-! Uncached model loading: meshes\brkbl#426:1
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#427.ogf
-! Uncached model loading: meshes\brkbl#427:1
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#428.ogf
-! Uncached model loading: meshes\brkbl#428:1
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#429.ogf
-! Uncached model loading: meshes\brkbl#429:1
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#430.ogf
-! Uncached model loading: meshes\brkbl#430:1
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#431.ogf
-! Uncached model loading: meshes\brkbl#431:1
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#432.ogf
-! Uncached model loading: meshes\brkbl#432:1
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#433.ogf
-! Uncached model loading: meshes\brkbl#433:1
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#434.ogf
-! Uncached model loading: meshes\brkbl#434:1
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#435.ogf
-! Uncached model loading: meshes\brkbl#435:1
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#436.ogf
-! Uncached model loading: meshes\brkbl#436:1
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#437.ogf
-! Uncached model loading: meshes\brkbl#437:1
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#438.ogf
-! Uncached model loading: meshes\brkbl#438:1
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#439.ogf
-! Uncached model loading: meshes\brkbl#439:1
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#440.ogf
-! Uncached model loading: meshes\brkbl#440:1
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#441.ogf
-! Uncached model loading: meshes\brkbl#441:1
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#442.ogf
-! Uncached model loading: meshes\brkbl#442:1
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#443.ogf
-! Uncached model loading: meshes\brkbl#443:1
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#444.ogf
-! Uncached model loading: meshes\brkbl#444:1
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#445.ogf
-! Uncached model loading: meshes\brkbl#445:1
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#446.ogf
-! Uncached model loading: meshes\brkbl#446:1
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#447.ogf
-! Uncached model loading: meshes\brkbl#447:1
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#448.ogf
-! Uncached model loading: meshes\brkbl#448:1
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#449.ogf
-! Uncached model loading: meshes\brkbl#449:1
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#450.ogf
-! Uncached model loading: meshes\brkbl#450:1
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#451.ogf
-! Uncached model loading: meshes\brkbl#451:1
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#452.ogf
-! Uncached model loading: meshes\brkbl#452:1
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#453.ogf
-! Uncached model loading: meshes\brkbl#453:1
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#454.ogf
-! Uncached model loading: meshes\brkbl#454:1
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#455.ogf
-! Uncached model loading: meshes\brkbl#455:1
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#456.ogf
-! Uncached model loading: meshes\brkbl#456:1
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#457.ogf
-! Uncached model loading: meshes\brkbl#457:1
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#458.ogf
-! Uncached model loading: meshes\brkbl#458:1
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#459.ogf
-! Uncached model loading: meshes\brkbl#459:1
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#460.ogf
-! Uncached model loading: meshes\brkbl#460:1
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#461.ogf
-! Uncached model loading: meshes\brkbl#461:1
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#462.ogf
-! Uncached model loading: meshes\brkbl#462:1
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#463.ogf
-! Uncached model loading: meshes\brkbl#463:1
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#464.ogf
-! Uncached model loading: meshes\brkbl#464:1
-! Uncached loading 'breakable_object'...
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#465.ogf
-! Uncached model loading: meshes\brkbl#465:1
-! Uncached loading 'breakable_object'...
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#466.ogf
-! Uncached model loading: meshes\brkbl#466:1
-! Uncached loading 'breakable_object'...
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#467.ogf
-! Uncached model loading: meshes\brkbl#467:1
-! Uncached loading 'breakable_object'...
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#468.ogf
-! Uncached model loading: meshes\brkbl#468:1
-! Uncached loading 'breakable_object'...
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#469.ogf
-! Uncached model loading: meshes\brkbl#469:1
-! Uncached loading 'breakable_object'...
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#470.ogf
-! Uncached model loading: meshes\brkbl#470:1
-! Uncached loading 'breakable_object'...
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#471.ogf
-! Uncached model loading: meshes\brkbl#471:1
-! Uncached loading 'breakable_object'...
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#472.ogf
-! Uncached model loading: meshes\brkbl#472:1
-! Uncached loading 'breakable_object'...
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#473.ogf
-! Uncached model loading: meshes\brkbl#473:1
-! Uncached loading 'breakable_object'...
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#474.ogf
-! Uncached model loading: meshes\brkbl#474:1
-! Uncached loading 'breakable_object'...
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#475.ogf
-! Uncached model loading: meshes\brkbl#475:1
-! Uncached loading 'breakable_object'...
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#476.ogf
-! Uncached model loading: meshes\brkbl#476:1
-! Uncached loading 'breakable_object'...
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#477.ogf
-! Uncached model loading: meshes\brkbl#477:1
-! Uncached loading 'breakable_object'...
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#478.ogf
-! Uncached model loading: meshes\brkbl#478:1
-! Uncached loading 'breakable_object'...
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#479.ogf
-! Uncached model loading: meshes\brkbl#479:1
-! Uncached loading 'breakable_object'...
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#480.ogf
-! Uncached model loading: meshes\brkbl#480:1
-! Uncached loading 'breakable_object'...
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#481.ogf
-! Uncached model loading: meshes\brkbl#481:1
-! Uncached loading 'breakable_object'...
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#482.ogf
-! Uncached model loading: meshes\brkbl#482:1
-! Uncached loading 'breakable_object'...
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#483.ogf
-! Uncached model loading: meshes\brkbl#483:1
-! Uncached loading 'breakable_object'...
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#484.ogf
-! Uncached model loading: meshes\brkbl#484:1
-! Uncached loading 'breakable_object'...
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#485.ogf
-! Uncached model loading: meshes\brkbl#485:1
-! Uncached loading 'breakable_object'...
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#486.ogf
-! Uncached model loading: meshes\brkbl#486:1
-! Uncached loading 'breakable_object'...
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#487.ogf
-! Uncached model loading: meshes\brkbl#487:1
-! Uncached loading 'breakable_object'...
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#488.ogf
-! Uncached model loading: meshes\brkbl#488:1
-! Uncached loading 'breakable_object'...
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#489.ogf
-! Uncached model loading: meshes\brkbl#489:1
-! Uncached loading 'breakable_object'...
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#490.ogf
-! Uncached model loading: meshes\brkbl#490:1
-! Uncached loading 'breakable_object'...
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#491.ogf
-! Uncached model loading: meshes\brkbl#491:1
-! Uncached loading 'breakable_object'...
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#492.ogf
-! Uncached model loading: meshes\brkbl#492:1
-! Uncached loading 'breakable_object'...
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#493.ogf
-! Uncached model loading: meshes\brkbl#493:1
-! Uncached loading 'breakable_object'...
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#494.ogf
-! Uncached model loading: meshes\brkbl#494:1
-! Uncached loading 'breakable_object'...
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#495.ogf
-! Uncached model loading: meshes\brkbl#495:1
-! Uncached loading 'breakable_object'...
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#496.ogf
-! Uncached model loading: meshes\brkbl#496:1
-! Uncached loading 'breakable_object'...
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#497.ogf
-! Uncached model loading: meshes\brkbl#497:1
-! Uncached loading 'breakable_object'...
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#498.ogf
-! Uncached model loading: meshes\brkbl#498:1
-! Uncached loading 'breakable_object'...
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#499.ogf
-! Uncached model loading: meshes\brkbl#499:1
-! Uncached loading 'breakable_object'...
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#500.ogf
-! Uncached model loading: meshes\brkbl#500:1
-! Uncached loading 'breakable_object'...
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#501.ogf
-! Uncached model loading: meshes\brkbl#501:1
-! Uncached loading 'breakable_object'...
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#502.ogf
-! Uncached model loading: meshes\brkbl#502:1
-! Uncached loading 'breakable_object'...
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#503.ogf
-! Uncached model loading: meshes\brkbl#503:1
-! Uncached loading 'breakable_object'...
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#504.ogf
-! Uncached model loading: meshes\brkbl#504:1
-! Uncached loading 'breakable_object'...
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#505.ogf
-! Uncached model loading: meshes\brkbl#505:1
-! Uncached loading 'breakable_object'...
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#506.ogf
-! Uncached model loading: meshes\brkbl#506:1
-! Uncached loading 'breakable_object'...
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#507.ogf
-! Uncached model loading: meshes\brkbl#507:1
-! Uncached loading 'breakable_object'...
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#508.ogf
-! Uncached model loading: meshes\brkbl#508:1
-! Uncached loading 'breakable_object'...
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#509.ogf
-! Uncached model loading: meshes\brkbl#509:1
-! Uncached loading 'breakable_object'...
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#510.ogf
-! Uncached model loading: meshes\brkbl#510:1
-! Uncached loading 'breakable_object'...
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#511.ogf
-! Uncached model loading: meshes\brkbl#511:1
-! Uncached loading 'breakable_object'...
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#512.ogf
-! Uncached model loading: meshes\brkbl#512:1
-! Uncached loading 'breakable_object'...
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#513.ogf
-! Uncached model loading: meshes\brkbl#513:1
-! Uncached loading 'breakable_object'...
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#514.ogf
-! Uncached model loading: meshes\brkbl#514:1
-! Uncached loading 'breakable_object'...
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#515.ogf
-! Uncached model loading: meshes\brkbl#515:1
-! Uncached loading 'breakable_object'...
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#516.ogf
-! Uncached model loading: meshes\brkbl#516:1
-! Uncached loading 'breakable_object'...
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#517.ogf
-! Uncached model loading: meshes\brkbl#517:1
-! Uncached loading 'breakable_object'...
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#518.ogf
-! Uncached model loading: meshes\brkbl#518:1
-! Uncached loading 'breakable_object'...
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#519.ogf
-! Uncached model loading: meshes\brkbl#519:1
-! Uncached loading 'breakable_object'...
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#520.ogf
-! Uncached model loading: meshes\brkbl#520:1
-! Uncached loading 'breakable_object'...
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#521.ogf
-! Uncached model loading: meshes\brkbl#521:1
-! Uncached loading 'breakable_object'...
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#522.ogf
-! Uncached model loading: meshes\brkbl#522:1
-! Uncached loading 'breakable_object'...
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#523.ogf
-! Uncached model loading: meshes\brkbl#523:1
-! Uncached loading 'breakable_object'...
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#524.ogf
-! Uncached model loading: meshes\brkbl#524:1
-! Uncached loading 'breakable_object'...
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#525.ogf
-! Uncached model loading: meshes\brkbl#525:1
-! Uncached loading 'breakable_object'...
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#526.ogf
-! Uncached model loading: meshes\brkbl#526:1
-! Uncached loading 'breakable_object'...
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#527.ogf
-! Uncached model loading: meshes\brkbl#527:1
-! Uncached loading 'breakable_object'...
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#528.ogf
-! Uncached model loading: meshes\brkbl#528:1
-! Uncached loading 'breakable_object'...
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#529.ogf
-! Uncached model loading: meshes\brkbl#529:1
-! Uncached loading 'breakable_object'...
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#530.ogf
-! Uncached model loading: meshes\brkbl#530:1
-! Uncached loading 'breakable_object'...
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#531.ogf
-! Uncached model loading: meshes\brkbl#531:1
-! Uncached loading 'breakable_object'...
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#532.ogf
-! Uncached model loading: meshes\brkbl#532:1
-! Uncached loading 'breakable_object'...
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#533.ogf
-! Uncached model loading: meshes\brkbl#533:1
-! Uncached loading 'breakable_object'...
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#534.ogf
-! Uncached model loading: meshes\brkbl#534:1
-! Uncached loading 'breakable_object'...
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#535.ogf
-! Uncached model loading: meshes\brkbl#535:1
-! Uncached loading 'breakable_object'...
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#536.ogf
-! Uncached model loading: meshes\brkbl#536:1
-! Uncached loading 'breakable_object'...
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#537.ogf
-! Uncached model loading: meshes\brkbl#537:1
-! Uncached loading 'breakable_object'...
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#538.ogf
-! Uncached model loading: meshes\brkbl#538:1
-! Uncached loading 'breakable_object'...
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#539.ogf
-! Uncached model loading: meshes\brkbl#539:1
-! Uncached loading 'breakable_object'...
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#540.ogf
-! Uncached model loading: meshes\brkbl#540:1
-! Uncached loading 'breakable_object'...
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#541.ogf
-! Uncached model loading: meshes\brkbl#541:1
-! Uncached loading 'breakable_object'...
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#542.ogf
-! Uncached model loading: meshes\brkbl#542:1
-! Uncached loading 'breakable_object'...
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#543.ogf
-! Uncached model loading: meshes\brkbl#543:1
-! Uncached loading 'breakable_object'...
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#544.ogf
-! Uncached model loading: meshes\brkbl#544:1
-! Uncached loading 'breakable_object'...
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#545.ogf
-! Uncached model loading: meshes\brkbl#545:1
-! Uncached loading 'breakable_object'...
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#546.ogf
-! Uncached model loading: meshes\brkbl#546:1
-! Uncached loading 'breakable_object'...
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#547.ogf
-! Uncached model loading: meshes\brkbl#547:1
-! Uncached loading 'breakable_object'...
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#548.ogf
-! Uncached model loading: meshes\brkbl#548:1
-! Uncached loading 'breakable_object'...
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#549.ogf
-! Uncached model loading: meshes\brkbl#549:1
-! Uncached loading 'breakable_object'...
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#550.ogf
-! Uncached model loading: meshes\brkbl#550:1
-! Uncached loading 'breakable_object'...
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#551.ogf
-! Uncached model loading: meshes\brkbl#551:1
-! Uncached loading 'breakable_object'...
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#552.ogf
-! Uncached model loading: meshes\brkbl#552:1
-! Uncached loading 'breakable_object'...
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#553.ogf
-! Uncached model loading: meshes\brkbl#553:1
-! Uncached loading 'breakable_object'...
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#554.ogf
-! Uncached model loading: meshes\brkbl#554:1
-! Uncached loading 'breakable_object'...
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#555.ogf
-! Uncached model loading: meshes\brkbl#555:1
-! Uncached loading 'breakable_object'...
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#556.ogf
-! Uncached model loading: meshes\brkbl#556:1
-! Uncached loading 'breakable_object'...
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#557.ogf
-! Uncached model loading: meshes\brkbl#557:1
-! Uncached loading 'breakable_object'...
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#558.ogf
-! Uncached model loading: meshes\brkbl#558:1
-! Uncached loading 'breakable_object'...
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#559.ogf
-! Uncached model loading: meshes\brkbl#559:1
-! Uncached loading 'breakable_object'...
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#560.ogf
-! Uncached model loading: meshes\brkbl#560:1
-! Uncached loading 'breakable_object'...
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#561.ogf
-! Uncached model loading: meshes\brkbl#561:1
-! Uncached loading 'breakable_object'...
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#562.ogf
-! Uncached model loading: meshes\brkbl#562:1
-! Uncached loading 'breakable_object'...
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#563.ogf
-! Uncached model loading: meshes\brkbl#563:1
-! Uncached loading 'breakable_object'...
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#564.ogf
-! Uncached model loading: meshes\brkbl#564:1
-! Uncached loading 'breakable_object'...
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#565.ogf
-! Uncached model loading: meshes\brkbl#565:1
-! Uncached loading 'breakable_object'...
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#566.ogf
-! Uncached model loading: meshes\brkbl#566:1
-! Uncached loading 'breakable_object'...
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#567.ogf
-! Uncached model loading: meshes\brkbl#567:1
-! Uncached loading 'breakable_object'...
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#568.ogf
-! Uncached model loading: meshes\brkbl#568:1
-! Uncached loading 'breakable_object'...
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#569.ogf
-! Uncached model loading: meshes\brkbl#569:1
-! Uncached loading 'breakable_object'...
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#570.ogf
-! Uncached model loading: meshes\brkbl#570:1
-! Uncached loading 'breakable_object'...
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#571.ogf
-! Uncached model loading: meshes\brkbl#571:1
-! Uncached loading 'breakable_object'...
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#572.ogf
-! Uncached model loading: meshes\brkbl#572:1
-! Uncached loading 'breakable_object'...
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#573.ogf
-! Uncached model loading: meshes\brkbl#573:1
-! Uncached loading 'breakable_object'...
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#574.ogf
-! Uncached model loading: meshes\brkbl#574:1
-! Uncached loading 'breakable_object'...
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#575.ogf
-! Uncached model loading: meshes\brkbl#575:1
-! Uncached loading 'breakable_object'...
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#576.ogf
-! Uncached model loading: meshes\brkbl#576:1
-! Uncached loading 'breakable_object'...
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#577.ogf
-! Uncached model loading: meshes\brkbl#577:1
-! Uncached loading 'breakable_object'...
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#578.ogf
-! Uncached model loading: meshes\brkbl#578:1
-! Uncached loading 'breakable_object'...
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#579.ogf
-! Uncached model loading: meshes\brkbl#579:1
-! Uncached loading 'breakable_object'...
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#580.ogf
-! Uncached model loading: meshes\brkbl#580:1
-! Uncached loading 'breakable_object'...
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#581.ogf
-! Uncached model loading: meshes\brkbl#581:1
-! Uncached loading 'breakable_object'...
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#582.ogf
-! Uncached model loading: meshes\brkbl#582:1
-! Uncached loading 'breakable_object'...
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#583.ogf
-! Uncached model loading: meshes\brkbl#583:1
-! Uncached loading 'breakable_object'...
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#584.ogf
-! Uncached model loading: meshes\brkbl#584:1
-! Uncached loading 'breakable_object'...
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#585.ogf
-! Uncached model loading: meshes\brkbl#585:1
-! Uncached loading 'breakable_object'...
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#586.ogf
-! Uncached model loading: meshes\brkbl#586:1
-! Uncached loading 'breakable_object'...
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#587.ogf
-! Uncached model loading: meshes\brkbl#587:1
-! Uncached loading 'breakable_object'...
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#588.ogf
-! Uncached model loading: meshes\brkbl#588:1
-! Uncached loading 'breakable_object'...
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#589.ogf
-! Uncached model loading: meshes\brkbl#589:1
-! Uncached loading 'breakable_object'...
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#590.ogf
-! Uncached model loading: meshes\brkbl#590:1
-! Uncached loading 'breakable_object'...
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#591.ogf
-! Uncached model loading: meshes\brkbl#591:1
-! Uncached loading 'breakable_object'...
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#592.ogf
-! Uncached model loading: meshes\brkbl#592:1
-! Uncached loading 'breakable_object'...
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#593.ogf
-! Uncached model loading: meshes\brkbl#593:1
-! Uncached loading 'breakable_object'...
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#594.ogf
-! Uncached model loading: meshes\brkbl#594:1
-! Uncached loading 'breakable_object'...
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#595.ogf
-! Uncached model loading: meshes\brkbl#595:1
-! Uncached loading 'breakable_object'...
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#596.ogf
-! Uncached model loading: meshes\brkbl#596:1
-! Uncached loading 'breakable_object'...
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#597.ogf
-! Uncached model loading: meshes\brkbl#597:1
-! Uncached loading 'breakable_object'...
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#598.ogf
-! Uncached model loading: meshes\brkbl#598:1
-! Uncached loading 'breakable_object'...
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#599.ogf
-! Uncached model loading: meshes\brkbl#599:1
-! Uncached loading 'breakable_object'...
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#600.ogf
-! Uncached model loading: meshes\brkbl#600:1
-! Uncached loading 'breakable_object'...
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#601.ogf
-! Uncached model loading: meshes\brkbl#601:1
-! Uncached loading 'breakable_object'...
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#602.ogf
-! Uncached model loading: meshes\brkbl#602:1
-! Uncached loading 'breakable_object'...
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#603.ogf
-! Uncached model loading: meshes\brkbl#603:1
-! Uncached loading 'breakable_object'...
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#604.ogf
-! Uncached model loading: meshes\brkbl#604:1
-! Uncached loading 'breakable_object'...
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#605.ogf
-! Uncached model loading: meshes\brkbl#605:1
-! Uncached loading 'breakable_object'...
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#606.ogf
-! Uncached model loading: meshes\brkbl#606:1
-! Uncached loading 'breakable_object'...
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#607.ogf
-! Uncached model loading: meshes\brkbl#607:1
-! Uncached loading 'breakable_object'...
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#608.ogf
-! Uncached model loading: meshes\brkbl#608:1
-! Uncached loading 'breakable_object'...
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#609.ogf
-! Uncached model loading: meshes\brkbl#609:1
-! Uncached loading 'breakable_object'...
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#610.ogf
-! Uncached model loading: meshes\brkbl#610:1
-! Uncached loading 'breakable_object'...
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#611.ogf
-! Uncached model loading: meshes\brkbl#611:1
-! Uncached loading 'breakable_object'...
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#612.ogf
-! Uncached model loading: meshes\brkbl#612:1
-! Uncached loading 'breakable_object'...
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#613.ogf
-! Uncached model loading: meshes\brkbl#613:1
-! Uncached loading 'breakable_object'...
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#614.ogf
-! Uncached model loading: meshes\brkbl#614:1
-! Uncached loading 'breakable_object'...
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#615.ogf
-! Uncached model loading: meshes\brkbl#615:1
-! Uncached loading 'breakable_object'...
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#616.ogf
-! Uncached model loading: meshes\brkbl#616:1
-! Uncached loading 'breakable_object'...
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#617.ogf
-! Uncached model loading: meshes\brkbl#617:1
-! Uncached loading 'breakable_object'...
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#618.ogf
-! Uncached model loading: meshes\brkbl#618:1
-! Uncached loading 'breakable_object'...
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#619.ogf
-! Uncached model loading: meshes\brkbl#619:1
-! Uncached loading 'breakable_object'...
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#620.ogf
-! Uncached model loading: meshes\brkbl#620:1
-! Uncached loading 'breakable_object'...
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#621.ogf
-! Uncached model loading: meshes\brkbl#621:1
-! Uncached loading 'breakable_object'...
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#622.ogf
-! Uncached model loading: meshes\brkbl#622:1
-! Uncached loading 'breakable_object'...
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#623.ogf
-! Uncached model loading: meshes\brkbl#623:1
-! Uncached loading 'breakable_object'...
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#624.ogf
-! Uncached model loading: meshes\brkbl#624:1
-! Uncached loading 'breakable_object'...
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#625.ogf
-! Uncached model loading: meshes\brkbl#625:1
-! Uncached loading 'breakable_object'...
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#626.ogf
-! Uncached model loading: meshes\brkbl#626:1
-! Uncached loading 'breakable_object'...
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#627.ogf
-! Uncached model loading: meshes\brkbl#627:1
-! Uncached loading 'breakable_object'...
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#628.ogf
-! Uncached model loading: meshes\brkbl#628:1
-! Uncached loading 'breakable_object'...
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#629.ogf
-! Uncached model loading: meshes\brkbl#629:1
-! Uncached loading 'breakable_object'...
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#630.ogf
-! Uncached model loading: meshes\brkbl#630:1
-! Uncached loading 'breakable_object'...
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#631.ogf
-! Uncached model loading: meshes\brkbl#631:1
-! Uncached loading 'breakable_object'...
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#632.ogf
-! Uncached model loading: meshes\brkbl#632:1
-! Uncached loading 'breakable_object'...
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#633.ogf
-! Uncached model loading: meshes\brkbl#633:1
-! Uncached loading 'breakable_object'...
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#634.ogf
-! Uncached model loading: meshes\brkbl#634:1
-! Uncached loading 'breakable_object'...
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#635.ogf
-! Uncached model loading: meshes\brkbl#635:1
-! Uncached loading 'breakable_object'...
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#636.ogf
-! Uncached model loading: meshes\brkbl#636:1
-! Uncached loading 'breakable_object'...
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#637.ogf
-! Uncached model loading: meshes\brkbl#637:1
-! Uncached loading 'breakable_object'...
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#638.ogf
-! Uncached model loading: meshes\brkbl#638:1
-! Uncached loading 'breakable_object'...
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#639.ogf
-! Uncached model loading: meshes\brkbl#639:1
-! Uncached loading 'breakable_object'...
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#640.ogf
-! Uncached model loading: meshes\brkbl#640:1
-! Uncached loading 'breakable_object'...
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#641.ogf
-! Uncached model loading: meshes\brkbl#641:1
-! Uncached loading 'breakable_object'...
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#642.ogf
-! Uncached model loading: meshes\brkbl#642:1
-! Uncached loading 'breakable_object'...
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#643.ogf
-! Uncached model loading: meshes\brkbl#643:1
-! Uncached loading 'breakable_object'...
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#644.ogf
-! Uncached model loading: meshes\brkbl#644:1
-! Uncached loading 'breakable_object'...
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#645.ogf
-! Uncached model loading: meshes\brkbl#645:1
-! Uncached loading 'breakable_object'...
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#646.ogf
-! Uncached model loading: meshes\brkbl#646:1
-! Uncached loading 'breakable_object'...
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#647.ogf
-! Uncached model loading: meshes\brkbl#647:1
-! Uncached loading 'breakable_object'...
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#648.ogf
-! Uncached model loading: meshes\brkbl#648:1
-! Uncached loading 'breakable_object'...
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#649.ogf
-! Uncached model loading: meshes\brkbl#649:1
-! Uncached loading 'breakable_object'...
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#650.ogf
-! Uncached model loading: meshes\brkbl#650:1
-! Uncached loading 'breakable_object'...
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#651.ogf
-! Uncached model loading: meshes\brkbl#651:1
-! Uncached loading 'breakable_object'...
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#652.ogf
-! Uncached model loading: meshes\brkbl#652:1
-! Uncached loading 'breakable_object'...
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#653.ogf
-! Uncached model loading: meshes\brkbl#653:1
-! Uncached loading 'breakable_object'...
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#654.ogf
-! Uncached model loading: meshes\brkbl#654:1
-! Uncached loading 'breakable_object'...
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#655.ogf
-! Uncached model loading: meshes\brkbl#655:1
-! Uncached loading 'breakable_object'...
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#656.ogf
-! Uncached model loading: meshes\brkbl#656:1
-! Uncached loading 'breakable_object'...
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#657.ogf
-! Uncached model loading: meshes\brkbl#657:1
-! Uncached loading 'breakable_object'...
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#658.ogf
-! Uncached model loading: meshes\brkbl#658:1
-! Uncached loading 'breakable_object'...
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#659.ogf
-! Uncached model loading: meshes\brkbl#659:1
-! Uncached loading 'breakable_object'...
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#660.ogf
-! Uncached model loading: meshes\brkbl#660:1
-! Uncached loading 'breakable_object'...
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#661.ogf
-! Uncached model loading: meshes\brkbl#661:1
-! Uncached loading 'breakable_object'...
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#662.ogf
-! Uncached model loading: meshes\brkbl#662:1
-! Uncached loading 'breakable_object'...
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#663.ogf
-! Uncached model loading: meshes\brkbl#663:1
-! Uncached loading 'breakable_object'...
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#664.ogf
-! Uncached model loading: meshes\brkbl#664:1
-! Uncached loading 'breakable_object'...
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#665.ogf
-! Uncached model loading: meshes\brkbl#665:1
-! Uncached loading 'breakable_object'...
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#666.ogf
-! Uncached model loading: meshes\brkbl#666:1
-! Uncached loading 'breakable_object'...
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#667.ogf
-! Uncached model loading: meshes\brkbl#667:1
-! Uncached loading 'breakable_object'...
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#668.ogf
-! Uncached model loading: meshes\brkbl#668:1
-! Uncached loading 'breakable_object'...
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#669.ogf
-! Uncached model loading: meshes\brkbl#669:1
-! Uncached loading 'breakable_object'...
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#670.ogf
-! Uncached model loading: meshes\brkbl#670:1
-! Uncached loading 'breakable_object'...
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#671.ogf
-! Uncached model loading: meshes\brkbl#671:1
-! Uncached loading 'breakable_object'...
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#672.ogf
-! Uncached model loading: meshes\brkbl#672:1
-! Uncached loading 'breakable_object'...
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#673.ogf
-! Uncached model loading: meshes\brkbl#673:1
-! Uncached loading 'breakable_object'...
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#674.ogf
-! Uncached model loading: meshes\brkbl#674:1
-! Uncached loading 'breakable_object'...
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#675.ogf
-! Uncached model loading: meshes\brkbl#675:1
-! Uncached loading 'breakable_object'...
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#676.ogf
-! Uncached model loading: meshes\brkbl#676:1
-! Uncached loading 'breakable_object'...
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#677.ogf
-! Uncached model loading: meshes\brkbl#677:1
-! Uncached loading 'breakable_object'...
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#678.ogf
-! Uncached model loading: meshes\brkbl#678:1
-! Uncached loading 'breakable_object'...
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#679.ogf
-! Uncached model loading: meshes\brkbl#679:1
-! Uncached loading 'breakable_object'...
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#680.ogf
-! Uncached model loading: meshes\brkbl#680:1
-! Uncached loading 'breakable_object'...
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#681.ogf
-! Uncached model loading: meshes\brkbl#681:1
-! Uncached loading 'breakable_object'...
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#682.ogf
-! Uncached model loading: meshes\brkbl#682:1
-! Uncached loading 'breakable_object'...
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#683.ogf
-! Uncached model loading: meshes\brkbl#683:1
-! Uncached loading 'breakable_object'...
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#684.ogf
-! Uncached model loading: meshes\brkbl#684:1
-! Uncached loading 'breakable_object'...
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#685.ogf
-! Uncached model loading: meshes\brkbl#685:1
-! Uncached loading 'breakable_object'...
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#686.ogf
-! Uncached model loading: meshes\brkbl#686:1
-! Uncached loading 'breakable_object'...
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#687.ogf
-! Uncached model loading: meshes\brkbl#687:1
-! Uncached loading 'breakable_object'...
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#688.ogf
-! Uncached model loading: meshes\brkbl#688:1
-! Uncached loading 'breakable_object'...
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#689.ogf
-! Uncached model loading: meshes\brkbl#689:1
-! Uncached loading 'breakable_object'...
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#690.ogf
-! Uncached model loading: meshes\brkbl#690:1
-! Uncached loading 'breakable_object'...
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#691.ogf
-! Uncached model loading: meshes\brkbl#691:1
-! Uncached loading 'breakable_object'...
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#692.ogf
-! Uncached model loading: meshes\brkbl#692:1
-! Uncached loading 'breakable_object'...
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#693.ogf
-! Uncached model loading: meshes\brkbl#693:1
-! Uncached loading 'breakable_object'...
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#694.ogf
-! Uncached model loading: meshes\brkbl#694:1
-! Uncached loading 'breakable_object'...
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#695.ogf
-! Uncached model loading: meshes\brkbl#695:1
-! Uncached loading 'breakable_object'...
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#696.ogf
-! Uncached model loading: meshes\brkbl#696:1
-! Uncached loading 'breakable_object'...
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#697.ogf
-! Uncached model loading: meshes\brkbl#697:1
-! Uncached loading 'breakable_object'...
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#698.ogf
-! Uncached model loading: meshes\brkbl#698:1
-! Uncached loading 'breakable_object'...
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#699.ogf
-! Uncached model loading: meshes\brkbl#699:1
-! Uncached loading 'breakable_object'...
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#700.ogf
-! Uncached model loading: meshes\brkbl#700:1
-! Uncached loading 'breakable_object'...
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#701.ogf
-! Uncached model loading: meshes\brkbl#701:1
-! Uncached loading 'breakable_object'...
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#702.ogf
-! Uncached model loading: meshes\brkbl#702:1
-! Uncached loading 'breakable_object'...
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#703.ogf
-! Uncached model loading: meshes\brkbl#703:1
-! Uncached loading 'breakable_object'...
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#704.ogf
-! Uncached model loading: meshes\brkbl#704:1
-! Uncached loading 'breakable_object'...
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#705.ogf
-! Uncached model loading: meshes\brkbl#705:1
-! Uncached loading 'breakable_object'...
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#706.ogf
-! Uncached model loading: meshes\brkbl#706:1
-! Uncached loading 'breakable_object'...
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#707.ogf
-! Uncached model loading: meshes\brkbl#707:1
-! Uncached loading 'breakable_object'...
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#708.ogf
-! Uncached model loading: meshes\brkbl#708:1
-! Uncached loading 'breakable_object'...
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#709.ogf
-! Uncached model loading: meshes\brkbl#709:1
-! Uncached loading 'breakable_object'...
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#710.ogf
-! Uncached model loading: meshes\brkbl#710:1
-! Uncached loading 'breakable_object'...
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#711.ogf
-! Uncached model loading: meshes\brkbl#711:1
-! Uncached loading 'breakable_object'...
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#712.ogf
-! Uncached model loading: meshes\brkbl#712:1
-! Uncached loading 'breakable_object'...
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#713.ogf
-! Uncached model loading: meshes\brkbl#713:1
-! Uncached loading 'breakable_object'...
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#714.ogf
-! Uncached model loading: meshes\brkbl#714:1
-! Uncached loading 'breakable_object'...
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#715.ogf
-! Uncached model loading: meshes\brkbl#715:1
-! Uncached loading 'breakable_object'...
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#716.ogf
-! Uncached model loading: meshes\brkbl#716:1
-! Uncached loading 'breakable_object'...
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#717.ogf
-! Uncached model loading: meshes\brkbl#717:1
-! Uncached loading 'breakable_object'...
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#718.ogf
-! Uncached model loading: meshes\brkbl#718:1
-! Uncached loading 'breakable_object'...
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#719.ogf
-! Uncached model loading: meshes\brkbl#719:1
-! Uncached loading 'breakable_object'...
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#720.ogf
-! Uncached model loading: meshes\brkbl#720:1
-! Uncached loading 'breakable_object'...
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#721.ogf
-! Uncached model loading: meshes\brkbl#721:1
-! Uncached loading 'breakable_object'...
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#722.ogf
-! Uncached model loading: meshes\brkbl#722:1
-! Uncached loading 'breakable_object'...
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#723.ogf
-! Uncached model loading: meshes\brkbl#723:1
-! Uncached loading 'breakable_object'...
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#724.ogf
-! Uncached model loading: meshes\brkbl#724:1
-! Uncached loading 'breakable_object'...
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#725.ogf
-! Uncached model loading: meshes\brkbl#725:1
-! Uncached loading 'breakable_object'...
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#726.ogf
-! Uncached model loading: meshes\brkbl#726:1
-! Uncached loading 'breakable_object'...
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#727.ogf
-! Uncached model loading: meshes\brkbl#727:1
-! Uncached loading 'breakable_object'...
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#728.ogf
-! Uncached model loading: meshes\brkbl#728:1
-! Uncached loading 'breakable_object'...
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#729.ogf
-! Uncached model loading: meshes\brkbl#729:1
-! Uncached loading 'breakable_object'...
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#730.ogf
-! Uncached model loading: meshes\brkbl#730:1
-! Uncached loading 'breakable_object'...
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#731.ogf
-! Uncached model loading: meshes\brkbl#731:1
-! Uncached loading 'breakable_object'...
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#732.ogf
-! Uncached model loading: meshes\brkbl#732:1
-! Uncached loading 'breakable_object'...
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#733.ogf
-! Uncached model loading: meshes\brkbl#733:1
-! Uncached loading 'breakable_object'...
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#734.ogf
-! Uncached model loading: meshes\brkbl#734:1
-! Uncached loading 'breakable_object'...
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#735.ogf
-! Uncached model loading: meshes\brkbl#735:1
-! Uncached loading 'breakable_object'...
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#736.ogf
-! Uncached model loading: meshes\brkbl#736:1
-! Uncached loading 'breakable_object'...
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#737.ogf
-! Uncached model loading: meshes\brkbl#737:1
-! Uncached loading 'breakable_object'...
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#738.ogf
-! Uncached model loading: meshes\brkbl#738:1
-! Uncached loading 'breakable_object'...
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#739.ogf
-! Uncached model loading: meshes\brkbl#739:1
-! Uncached loading 'breakable_object'...
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#740.ogf
-! Uncached model loading: meshes\brkbl#740:1
-! Uncached loading 'breakable_object'...
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#741.ogf
-! Uncached model loading: meshes\brkbl#741:1
-! Uncached loading 'breakable_object'...
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#742.ogf
-! Uncached model loading: meshes\brkbl#742:1
-! Uncached loading 'breakable_object'...
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#743.ogf
-! Uncached model loading: meshes\brkbl#743:1
-! Uncached loading 'breakable_object'...
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#744.ogf
-! Uncached model loading: meshes\brkbl#744:1
-! Uncached loading 'breakable_object'...
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#745.ogf
-! Uncached model loading: meshes\brkbl#745:1
-! Uncached loading 'breakable_object'...
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#746.ogf
-! Uncached model loading: meshes\brkbl#746:1
-! Uncached loading 'breakable_object'...
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#747.ogf
-! Uncached model loading: meshes\brkbl#747:1
-! Uncached loading 'breakable_object'...
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#748.ogf
-! Uncached model loading: meshes\brkbl#748:1
-! Uncached loading 'breakable_object'...
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#749.ogf
-! Uncached model loading: meshes\brkbl#749:1
-! Uncached loading 'breakable_object'...
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#750.ogf
-! Uncached model loading: meshes\brkbl#750:1
-! Uncached loading 'breakable_object'...
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#751.ogf
-! Uncached model loading: meshes\brkbl#751:1
-! Uncached loading 'breakable_object'...
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#752.ogf
-! Uncached model loading: meshes\brkbl#752:1
-! Uncached loading 'breakable_object'...
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#753.ogf
-! Uncached model loading: meshes\brkbl#753:1
-! Uncached loading 'breakable_object'...
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#754.ogf
-! Uncached model loading: meshes\brkbl#754:1
-! Uncached loading 'breakable_object'...
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#755.ogf
-! Uncached model loading: meshes\brkbl#755:1
-! Uncached loading 'breakable_object'...
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#756.ogf
-! Uncached model loading: meshes\brkbl#756:1
-! Uncached loading 'breakable_object'...
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#757.ogf
-! Uncached model loading: meshes\brkbl#757:1
-! Uncached loading 'breakable_object'...
-! Uncached model loading: gamedata\levels\l05_bar_rostok\meshes\brkbl#758.ogf
-! Uncached model loading: meshes\brkbl#758:1
-Core object bar_stalker_01 is binded with the script object
-Core object bar_stalker_02 is binded with the script object
-Core object bar_stalker_03 is binded with the script object
-Core object bar_stalker_04 is binded with the script object
-Core object bar_stalker_05 is binded with the script object
-Core object bar_stalker_06 is binded with the script object
-Core object bar_stalker_07 is binded with the script object
-Core object bar_stalker_08 is binded with the script object
-Core object bar_stalker_09 is binded with the script object
-Core object bar_stalker_11 is binded with the script object
-Core object bar_stalker_10 is binded with the script object
-Core object bar_stalker_12 is binded with the script object
-Core object bar_stalker_13 is binded with the script object
-Core object bar_stalker_15 is binded with the script object
-! Uncached model loading: gamedata\meshes\actors\monolit\stalker_mo_exo.ogf
-! Uncached model loading: actors\monolit\stalker_mo_exo:1
-! Uncached model loading: actors\monolit\stalker_mo_exo:2
-! Uncached model loading: actors\monolit\stalker_mo_exo:3
-Loading reference motions: actors\stalker_animation
-Core object m_fraction_commander0004 is binded with the script object
-! CLightProjector::setup - ID out of range
-! CLightProjector::setup - ID out of range
-! CLightProjector::setup - ID out of range
-! Uncached loading 'm_bloodsucker_e'...
-! Uncached model loading: gamedata\meshes\monsters\krovosos\krovosos.ogf
-! Uncached model loading: monsters\krovosos\krovosos:1
-! Uncached model loading: monsters\krovosos\krovosos:2
-! Invalid ogg-comment version, file:  gamedata\sounds\monsters\bloodsucker\idle_0.ogg
-! Invalid ogg-comment version, file:  gamedata\sounds\monsters\bloodsucker\idle_1.ogg
-! Invalid ogg-comment version, file:  gamedata\sounds\monsters\bloodsucker\idle_2.ogg
-! Invalid ogg-comment version, file:  gamedata\sounds\monsters\bloodsucker\idle_3.ogg
-! Invalid ogg-comment version, file:  gamedata\sounds\monsters\bloodsucker\idle_4.ogg
-! Invalid ogg-comment version, file:  gamedata\sounds\monsters\bloodsucker\idle_5.ogg
-! Invalid ogg-comment version, file:  gamedata\sounds\monsters\bloodsucker\eat_0.ogg
-! Invalid ogg-comment version, file:  gamedata\sounds\monsters\bloodsucker\eat_1.ogg
-! Invalid ogg-comment version, file:  gamedata\sounds\monsters\bloodsucker\eat_2.ogg
-! Invalid ogg-comment version, file:  gamedata\sounds\monsters\bloodsucker\eat_3.ogg
-! Invalid ogg-comment version, file:  gamedata\sounds\monsters\bloodsucker\attack_0.ogg
-! Invalid ogg-comment version, file:  gamedata\sounds\monsters\bloodsucker\attack_1.ogg
-! Invalid ogg-comment version, file:  gamedata\sounds\monsters\bloodsucker\attack_2.ogg
-! Invalid ogg-comment version, file:  gamedata\sounds\monsters\bloodsucker\attack_3.ogg
-! Invalid ogg-comment version, file:  gamedata\sounds\monsters\bloodsucker\attack_hit_0.ogg
-! Invalid ogg-comment version, file:  gamedata\sounds\monsters\bloodsucker\attack_hit_1.ogg
-! Invalid ogg-comment version, file:  gamedata\sounds\monsters\bloodsucker\attack_hit_2.ogg
-! Invalid ogg-comment version, file:  gamedata\sounds\monsters\bloodsucker\attack_hit_3.ogg
-! Invalid ogg-comment version, file:  gamedata\sounds\monsters\bloodsucker\hit_0.ogg
-! Invalid ogg-comment version, file:  gamedata\sounds\monsters\bloodsucker\hit_1.ogg
-! Invalid ogg-comment version, file:  gamedata\sounds\monsters\bloodsucker\hit_2.ogg
-! Invalid ogg-comment version, file:  gamedata\sounds\monsters\bloodsucker\hit_3.ogg
-! Invalid ogg-comment version, file:  gamedata\sounds\monsters\bloodsucker\die_0.ogg
-! Invalid ogg-comment version, file:  gamedata\sounds\monsters\bloodsucker\die_1.ogg
-! Invalid ogg-comment version, file:  gamedata\sounds\monsters\bloodsucker\die_2.ogg
-! Invalid ogg-comment version, file:  gamedata\sounds\monsters\bloodsucker\die_3.ogg
-! Uncached loading 'm_bloodsucker_e'...
-! There are no sounds with prefix monsters\boar\idle_
-! There are no sounds with prefix monsters\boar\eat_
-! There are no sounds with prefix monsters\boar\attack_
-! There are no sounds with prefix monsters\boar\hit_
-! There are no sounds with prefix monsters\boar\die_
-! There are no sounds with prefix monsters\boar\threaten_
-! There are no sounds with prefix monsters\boar\hit_
-! There are no sounds with prefix monsters\boar\idle_
-! There are no sounds with prefix monsters\boar\eat_
-! There are no sounds with prefix monsters\boar\attack_
-! There are no sounds with prefix monsters\boar\hit_
-! There are no sounds with prefix monsters\boar\die_
-! There are no sounds with prefix monsters\boar\threaten_
-! There are no sounds with prefix monsters\boar\hit_
-Core object m_fraction_commander0010 is binded with the script object
-! CLightProjector::setup - ID out of range
-! CLightProjector::setup - ID out of range
-! CLightProjector::setup - ID out of range
-! CLightProjector::setup - ID out of range
-! CLightProjector::setup - ID out of range
-! CLightProjector::setup - ID out of range
-! CLightProjector::setup - ID out of range
-! CLightProjector::setup - ID out of range
-! CLightProjector::setup - ID out of range
-Destroying binded object bar_stalker_13
-Destroying binded object bar_stalker_12
-Destroying binded object bar_stalker_10
-Destroying binded object bar_stalker_11
-Destroying binded object bar_stalker_09
-Destroying binded object bar_stalker_08
-Destroying binded object bar_stalker_07
-Destroying binded object bar_stalker_06
-Destroying binded object bar_stalker_05
-Destroying binded object bar_stalker_04
-Destroying binded object bar_stalker_03
-Destroying binded object bar_stalker_02
-Destroying binded object bar_stalker_01
-! CLightProjector::setup - ID out of range
-! CLightProjector::setup - ID out of range
-! CLightProjector::setup - ID out of range
-* MEMORY USAGE: 452772 K
-- Disconnect
-Destroying binded object m_fraction_commander0010
-Destroying binded object m_fraction_commander0004
-Destroying binded object bar_stalker_15
-Destroying binded object actor
-cl_netADR_Server 1
-cl_netADR_Device 1
-cl_netCORE 1
-- Destroying level
 ***STOP*** file '(null)', line 0.
 ***Reason***: *** Internal Error ***
-Saved dump file to 'logs\xray_Alexey_12-26-26_00-15-23.mdmp'
+Saved dump file to 'logs\xray_Alexey_12-26-26_02-01-43.mdmp'
