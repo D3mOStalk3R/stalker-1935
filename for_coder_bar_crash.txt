@@ -1,0 +1,41 @@
+﻿ЗАДАЧА: починить нативный краш при переходе Свалка→Бар в S.T.A.L.K.E.R. build 1935
+
+СИМПТОМ:
+При подходе к переходу Свалка→Бар:
+***STOP*** file '(null)', line 0.
+***Reason***: *** Internal Error ***
+Destroying binded object dolg_patrol_commander
+
+Кордон и Свалка работают, торговля работает. Крашит только на фазе Destroying level при переходе.
+
+ДИАГНОЗ КОДЕРА:
+В бинарном файле all.spawn объект dolg_patrol_commander имеет custom_data с путями:
+- garpage_dolg_patrol_look (ОПЕЧАТКА)
+- garpage_dolg_patrol_move (ОПЕЧАТКА)
+
+При Destroying level движок вызывает unbind-логику, которая обращается к несуществующему пути → null pointer → Internal Error.
+
+ЧТО МЫ УЖЕ ПРОБОВАЛИ (не помогло):
+1. Validity guard на set_switch_online в garbage_monster_attack.script (патч применён)
+2. Nil-guard сцены в xr_dram_scene.script
+3. Счётчики циклов в l_rostok.script и garbage_monster_attack.script
+4. Снижение switch_distance до 50 в system.ltx
+5. r__supersample 4 (откачено с 0, который ломает рендер)
+
+Lua-патчи не лечат — краш нативный, происходит в C++ коде движка при unbind.
+
+РЕШЕНИЕ (план кодера):
+Декомпилировать all.spawn через ACDC, исправить опечатку:
+- garpage_dolg_patrol_look → garbage_dolg_patrol_look
+- garpage_dolg_patrol_move → garbage_dolg_patrol_move
+Скомпилировать обратно.
+
+ПРИЛОЖЕНЫ:
+- xr_commander.script (к нему привязан dolg_patrol_commander)
+- level_news.script (упоминает dolg_patrol)
+- xray_alexey.log (последний лог с крашем)
+- system.ltx (текущее состояние)
+- Все скрипты Свалки и Бара из репозитория https://github.com/D3mOStalk3R/stalker-1935
+
+ВОПРОС К КОДЕРУ:
+Есть ли у тебя ACDC/xrAI для работы с all.spawn? Если да — дай пошаговую инструкцию декомпиляции/компиляции. Если нет — предложи альтернативу.
