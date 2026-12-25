@@ -42,6 +42,7 @@ local monsters 		= { "m_bloodsucker_e0006", "m_bloodsucker_e0007", "m_bloodsucke
 local monsters_id 	= {}
 
 function main()
+	if true then return end  -- FIX 1935: bloodsucker ambush states not in native engine
 	while(small_script.GetMonsterId(monsters, monsters_id) == false) do
 		wait()
 	end
