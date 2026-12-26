@@ -1,0 +1,12 @@
+﻿СКАЧАЙ ВСЕ 3 АРХИВА И РАСПАКУЙ В ОДНУ ПАПКУ:
+
+1. docs.zip → README.md, INSTRUCTIONS.md
+2. acdc_tools.zip → папка tools/
+3. spawn_files.zip → папка spawn/
+
+Strawberry Perl качай сам с: https://strawberryperl.com/download/5.24.4.1/strawberry-perl-5.24.4.1-64bit-portable.zip
+Распакуй в папку perl/ рядом с tools/
+
+ЗАПУСК:
+cd tools
+..\perl\strawberry-perl-5.24.4.1-64bit-portable\perl\bin\perl.exe universal_acdc.pl -d ..\spawn\all.spawn -out decompiled -nofatal
